@@ -1,0 +1,17 @@
+version: '3'
+tasks:
+  cli:
+    cmds:
+      - go run ./cmd/ms-go-help-cli {{.CLI_ARGS}}
+  run:
+    cmds:
+      - go run ./cmd/ms-go-help
+  migrate-up:
+    cmds:
+      - go run ./cmd/ms-go-help-migrate up
+  migrate-status:
+    cmds:
+      - go run ./cmd/ms-go-help-migrate status
+  test:
+    cmds:
+      - go test ./...

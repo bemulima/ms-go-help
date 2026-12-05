@@ -1,0 +1,2518 @@
+{
+  "schema_version": "help.seed.v1",
+  "profile": "prod",
+  "categories": [
+    {
+      "code": "actor",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "ИИ-наставник",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "AI teacher",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "ЖИ мұғалімі",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "ЖИ мугалими",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "AI o‘qituvchi",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯзгори зеҳни сунъӣ",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Emeli aň mugallymy",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "auth",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Аккаунт",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Account",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Тіркелгі",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Аккаунт",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Hisob",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Ҳисоб",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Hasap",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "course",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Курсы",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Courses",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Курстар",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Курстар",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Kurslar",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Курсҳо",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Kurslar",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "lesson",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Уроки",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Lessons",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Сабақтар",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Сабактар",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Darslar",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Дарсҳо",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Sapaklar",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "task",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Практика",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Practice",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Тәжірибе",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Практика",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Amaliyot",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Машқ",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Amalyýet",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "test",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Тесты",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Tests",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Тесттер",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Тесттер",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Testlar",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Санҷишҳо",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Synaglar",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "tz",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Проекты и ТЗ",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Projects and specifications",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Жобалар мен техникалық тапсырмалар",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Долбоорлор жана техникалык тапшырмалар",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Loyihalar va texnik topshiriqlar",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Лоиҳаҳо ва супоришҳои техникӣ",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Taslamalar we tehniki ýumuşlar",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "code": "calendar",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Календарь",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Calendar",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Күнтізбе",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Календарь",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Taqvim",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Тақвим",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Senenama",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "code": "actor.identity",
+      "category": "actor",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Кто такой Йоги?",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Who is Yogi?",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Йоги кім?",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Йоги ким?",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Yogi kim?",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Йоги кист?",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Ýogi kim?",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Кто такой Йоги?"
+        },
+        {
+          "locale": "en",
+          "value": "Who is Yogi?"
+        },
+        {
+          "locale": "kk",
+          "value": "Йоги кім?"
+        },
+        {
+          "locale": "ky",
+          "value": "Йоги ким?"
+        },
+        {
+          "locale": "uz",
+          "value": "Yogi kim?"
+        },
+        {
+          "locale": "tg",
+          "value": "Йоги кист?"
+        },
+        {
+          "locale": "tk",
+          "value": "Ýogi kim?"
+        }
+      ],
+      "intents": [
+        "help.identity",
+        "help.platform"
+      ]
+    },
+    {
+      "code": "actor.capabilities",
+      "category": "actor",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Что умеет ИИ-учитель?",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "What can the AI teacher do?",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "ЖИ мұғалімі не істей алады?",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "ЖИ мугалими эмне кыла алат?",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "AI o‘qituvchi nimalarni qila oladi?",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯзгори зеҳни сунъӣ чӣ кор карда метавонад?",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Emeli aň mugallymy näme edip bilýär?",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Что умеет ИИ-учитель?"
+        },
+        {
+          "locale": "en",
+          "value": "What can the AI teacher do?"
+        },
+        {
+          "locale": "kk",
+          "value": "ЖИ мұғалімі не істей алады?"
+        },
+        {
+          "locale": "ky",
+          "value": "ЖИ мугалими эмне кыла алат?"
+        },
+        {
+          "locale": "uz",
+          "value": "AI o‘qituvchi nimalarni qila oladi?"
+        },
+        {
+          "locale": "tg",
+          "value": "Омӯзгори зеҳни сунъӣ чӣ кор карда метавонад?"
+        },
+        {
+          "locale": "tk",
+          "value": "Emeli aň mugallymy näme edip bilýär?"
+        }
+      ],
+      "intents": [
+        "help.capabilities",
+        "help.platform"
+      ]
+    },
+    {
+      "code": "actor.limitations",
+      "category": "actor",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Ограничения ИИ-учителя",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "AI teacher limitations",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "ЖИ мұғалімінің шектеулері",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "ЖИ мугалиминин чектөөлөрү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "AI o‘qituvchining cheklovlari",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Маҳдудиятҳои омӯзгор",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Mugallymyň çäklendirmeleri",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Ограничения ИИ-учителя"
+        },
+        {
+          "locale": "en",
+          "value": "AI teacher limitations"
+        },
+        {
+          "locale": "kk",
+          "value": "ЖИ мұғалімінің шектеулері"
+        },
+        {
+          "locale": "ky",
+          "value": "ЖИ мугалиминин чектөөлөрү"
+        },
+        {
+          "locale": "uz",
+          "value": "AI o‘qituvchining cheklovlari"
+        },
+        {
+          "locale": "tg",
+          "value": "Маҳдудиятҳои омӯзгор"
+        },
+        {
+          "locale": "tk",
+          "value": "Mugallymyň çäklendirmeleri"
+        }
+      ],
+      "intents": [
+        "help.limitations"
+      ]
+    },
+    {
+      "code": "actor.learning_process",
+      "category": "actor",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Как проходит обучение?",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "How does learning work?",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу қалай өтеді?",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу кандай өтөт?",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "O‘qish qanday kechadi?",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯзиш чӣ гуна мегузарад?",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw nähili geçýär?",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Как проходит обучение?"
+        },
+        {
+          "locale": "en",
+          "value": "How does learning work?"
+        },
+        {
+          "locale": "kk",
+          "value": "Оқу қалай өтеді?"
+        },
+        {
+          "locale": "ky",
+          "value": "Окуу кандай өтөт?"
+        },
+        {
+          "locale": "uz",
+          "value": "O‘qish qanday kechadi?"
+        },
+        {
+          "locale": "tg",
+          "value": "Омӯзиш чӣ гуна мегузарад?"
+        },
+        {
+          "locale": "tk",
+          "value": "Okuw nähili geçýär?"
+        }
+      ],
+      "intents": [
+        "help.learning_process",
+        "help.feature_usage"
+      ]
+    },
+    {
+      "code": "actor.availability",
+      "category": "actor",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Доступность функций",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Feature availability",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Функциялардың қолжетімділігі",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Функциялардын жеткиликтүүлүгү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Funksiyalar mavjudligi",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Дастрасии имкониятҳо",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Funksiýalaryň elýeterliligi",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Доступность функций"
+        },
+        {
+          "locale": "en",
+          "value": "Feature availability"
+        },
+        {
+          "locale": "kk",
+          "value": "Функциялардың қолжетімділігі"
+        },
+        {
+          "locale": "ky",
+          "value": "Функциялардын жеткиликтүүлүгү"
+        },
+        {
+          "locale": "uz",
+          "value": "Funksiyalar mavjudligi"
+        },
+        {
+          "locale": "tg",
+          "value": "Дастрасии имкониятҳо"
+        },
+        {
+          "locale": "tk",
+          "value": "Funksiýalaryň elýeterliligi"
+        }
+      ],
+      "intents": [
+        "help.availability"
+      ]
+    },
+    {
+      "code": "auth.password_reset",
+      "category": "auth",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Восстановление пароля",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Password recovery",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Құпиясөзді қалпына келтіру",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Сырсөздү калыбына келтирүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Parolni tiklash",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Барқарор кардани рамз",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Açarsözi dikeltmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Восстановление пароля"
+        },
+        {
+          "locale": "en",
+          "value": "Password recovery"
+        },
+        {
+          "locale": "kk",
+          "value": "Құпиясөзді қалпына келтіру"
+        },
+        {
+          "locale": "ky",
+          "value": "Сырсөздү калыбына келтирүү"
+        },
+        {
+          "locale": "uz",
+          "value": "Parolni tiklash"
+        },
+        {
+          "locale": "tg",
+          "value": "Барқарор кардани рамз"
+        },
+        {
+          "locale": "tk",
+          "value": "Açarsözi dikeltmek"
+        }
+      ],
+      "intents": [
+        "help.feature_usage",
+        "help.platform"
+      ]
+    },
+    {
+      "code": "auth.login",
+      "category": "auth",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Вход в аккаунт",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Sign in",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Тіркелгіге кіру",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Аккаунтка кирүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Hisobga kirish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Воридшавӣ ба ҳисоб",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Hasaba girmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Вход в аккаунт"
+        },
+        {
+          "locale": "en",
+          "value": "Sign in"
+        },
+        {
+          "locale": "kk",
+          "value": "Тіркелгіге кіру"
+        },
+        {
+          "locale": "ky",
+          "value": "Аккаунтка кирүү"
+        },
+        {
+          "locale": "uz",
+          "value": "Hisobga kirish"
+        },
+        {
+          "locale": "tg",
+          "value": "Воридшавӣ ба ҳисоб"
+        },
+        {
+          "locale": "tk",
+          "value": "Hasaba girmek"
+        }
+      ],
+      "intents": [
+        "help.feature_usage"
+      ]
+    },
+    {
+      "code": "auth.register",
+      "category": "auth",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Регистрация",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Registration",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Тіркелу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Катталуу",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Ro‘yxatdan o‘tish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Сабти ном",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Hasaba alynmak",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Регистрация"
+        },
+        {
+          "locale": "en",
+          "value": "Registration"
+        },
+        {
+          "locale": "kk",
+          "value": "Тіркелу"
+        },
+        {
+          "locale": "ky",
+          "value": "Катталуу"
+        },
+        {
+          "locale": "uz",
+          "value": "Ro‘yxatdan o‘tish"
+        },
+        {
+          "locale": "tg",
+          "value": "Сабти ном"
+        },
+        {
+          "locale": "tk",
+          "value": "Hasaba alynmak"
+        }
+      ],
+      "intents": [
+        "help.feature_usage"
+      ]
+    },
+    {
+      "code": "course.catalog",
+      "category": "course",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Каталог курсов",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Course catalog",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Курстар каталогы",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Курстар каталогу",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Kurslar katalogi",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Феҳристи курсҳо",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Kurslaryň katalogy",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Каталог курсов"
+        },
+        {
+          "locale": "en",
+          "value": "Course catalog"
+        },
+        {
+          "locale": "kk",
+          "value": "Курстар каталогы"
+        },
+        {
+          "locale": "ky",
+          "value": "Курстар каталогу"
+        },
+        {
+          "locale": "uz",
+          "value": "Kurslar katalogi"
+        },
+        {
+          "locale": "tg",
+          "value": "Феҳристи курсҳо"
+        },
+        {
+          "locale": "tk",
+          "value": "Kurslaryň katalogy"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.feature_usage"
+      ]
+    },
+    {
+      "code": "course.selection",
+      "category": "course",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Как выбрать курс?",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Choosing a course",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Курсты қалай таңдау керек?",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Курсту кантип тандоо керек?",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Kursni qanday tanlash kerak?",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Чӣ гуна курс интихоб кардан лозим?",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Kursy nädip saýlamaly?",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Как выбрать курс?"
+        },
+        {
+          "locale": "en",
+          "value": "Choosing a course"
+        },
+        {
+          "locale": "kk",
+          "value": "Курсты қалай таңдау керек?"
+        },
+        {
+          "locale": "ky",
+          "value": "Курсту кантип тандоо керек?"
+        },
+        {
+          "locale": "uz",
+          "value": "Kursni qanday tanlash kerak?"
+        },
+        {
+          "locale": "tg",
+          "value": "Чӣ гуна курс интихоб кардан лозим?"
+        },
+        {
+          "locale": "tk",
+          "value": "Kursy nädip saýlamaly?"
+        }
+      ],
+      "intents": [
+        "help.learning_process",
+        "help.feature_usage"
+      ]
+    },
+    {
+      "code": "lesson.study",
+      "category": "lesson",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Работа с уроком",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Studying a lesson",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Сабақты оқу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Сабакты окуу",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Darsni o‘rganish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯхтани дарс",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Sapagy öwrenmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Работа с уроком"
+        },
+        {
+          "locale": "en",
+          "value": "Studying a lesson"
+        },
+        {
+          "locale": "kk",
+          "value": "Сабақты оқу"
+        },
+        {
+          "locale": "ky",
+          "value": "Сабакты окуу"
+        },
+        {
+          "locale": "uz",
+          "value": "Darsni o‘rganish"
+        },
+        {
+          "locale": "tg",
+          "value": "Омӯхтани дарс"
+        },
+        {
+          "locale": "tk",
+          "value": "Sapagy öwrenmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.feature_usage",
+        "help.learning_process"
+      ]
+    },
+    {
+      "code": "task.practice",
+      "category": "task",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Практические задания",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Practical tasks",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Практикалық тапсырмалар",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Практикалык тапшырмалар",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Amaliy topshiriqlar",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Супоришҳои амалӣ",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Amaly ýumuşlar",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Практические задания"
+        },
+        {
+          "locale": "en",
+          "value": "Practical tasks"
+        },
+        {
+          "locale": "kk",
+          "value": "Практикалық тапсырмалар"
+        },
+        {
+          "locale": "ky",
+          "value": "Практикалык тапшырмалар"
+        },
+        {
+          "locale": "uz",
+          "value": "Amaliy topshiriqlar"
+        },
+        {
+          "locale": "tg",
+          "value": "Супоришҳои амалӣ"
+        },
+        {
+          "locale": "tk",
+          "value": "Amaly ýumuşlar"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.feature_usage",
+        "help.learning_process"
+      ]
+    },
+    {
+      "code": "test.diagnostics",
+      "category": "test",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Диагностика знаний",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Knowledge assessment",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Білім диагностикасы",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Билимди диагностикалоо",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Bilim diagnostikasi",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Арзёбии дониш",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Bilimi bahalandyrmak",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Диагностика знаний"
+        },
+        {
+          "locale": "en",
+          "value": "Knowledge assessment"
+        },
+        {
+          "locale": "kk",
+          "value": "Білім диагностикасы"
+        },
+        {
+          "locale": "ky",
+          "value": "Билимди диагностикалоо"
+        },
+        {
+          "locale": "uz",
+          "value": "Bilim diagnostikasi"
+        },
+        {
+          "locale": "tg",
+          "value": "Арзёбии дониш"
+        },
+        {
+          "locale": "tk",
+          "value": "Bilimi bahalandyrmak"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.learning_process"
+      ]
+    },
+    {
+      "code": "tz.specification",
+      "category": "tz",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Техническое задание проекта",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Project specification",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Жобаның техникалық тапсырмасы",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Долбоордун техникалык тапшырмасы",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Loyiha texnik topshirig‘i",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Супориши техникии лоиҳа",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Taslamanyň tehniki ýumşy",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Техническое задание проекта"
+        },
+        {
+          "locale": "en",
+          "value": "Project specification"
+        },
+        {
+          "locale": "kk",
+          "value": "Жобаның техникалық тапсырмасы"
+        },
+        {
+          "locale": "ky",
+          "value": "Долбоордун техникалык тапшырмасы"
+        },
+        {
+          "locale": "uz",
+          "value": "Loyiha texnik topshirig‘i"
+        },
+        {
+          "locale": "tg",
+          "value": "Супориши техникии лоиҳа"
+        },
+        {
+          "locale": "tk",
+          "value": "Taslamanyň tehniki ýumşy"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.feature_usage"
+      ]
+    },
+    {
+      "code": "calendar.events",
+      "category": "calendar",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Учебный календарь",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Learning calendar",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу күнтізбесі",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу календары",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv taqvimi",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Тақвими омӯзиш",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw senenamasy",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Учебный календарь"
+        },
+        {
+          "locale": "en",
+          "value": "Learning calendar"
+        },
+        {
+          "locale": "kk",
+          "value": "Оқу күнтізбесі"
+        },
+        {
+          "locale": "ky",
+          "value": "Окуу календары"
+        },
+        {
+          "locale": "uz",
+          "value": "O‘quv taqvimi"
+        },
+        {
+          "locale": "tg",
+          "value": "Тақвими омӯзиш"
+        },
+        {
+          "locale": "tk",
+          "value": "Okuw senenamasy"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.feature_usage"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "topic": "actor.identity",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Кто такой Йоги?",
+          "summary": "Йоги — ИИ-учитель Codechuman. Он помогает разобраться в программировании и учебном процессе, не заменяя вашу самостоятельную работу.",
+          "content": "Йоги — ИИ-учитель Codechuman. Он помогает разобраться в программировании и учебном процессе, не заменяя вашу самостоятельную работу.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Who is Yogi?",
+          "summary": "Yogi is Codechuman's AI teacher. It helps you understand programming and learning without replacing your own work.",
+          "content": "Yogi is Codechuman's AI teacher. It helps you understand programming and learning without replacing your own work.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Йоги кім?",
+          "summary": "Йоги — Codechuman ЖИ мұғалімі. Ол бағдарламалау мен оқу үдерісін түсінуге көмектеседі, бірақ өздік жұмысыңызды алмастырмайды.",
+          "content": "Йоги — Codechuman ЖИ мұғалімі. Ол бағдарламалау мен оқу үдерісін түсінуге көмектеседі, бірақ өздік жұмысыңызды алмастырмайды.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Йоги ким?",
+          "summary": "Йоги — Codechuman'дын ЖИ мугалими. Ал программалоону жана окуу процессин түшүнүүгө жардам берет, бирок өз алдынча ишиңизди алмаштырбайт.",
+          "content": "Йоги — Codechuman'дын ЖИ мугалими. Ал программалоону жана окуу процессин түшүнүүгө жардам берет, бирок өз алдынча ишиңизди алмаштырбайт.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Yogi kim?",
+          "summary": "Yogi — Codechuman AI o‘qituvchisi. U dasturlash va o‘quv jarayonini tushunishga yordam beradi, mustaqil ishingizni almashtirmaydi.",
+          "content": "Yogi — Codechuman AI o‘qituvchisi. U dasturlash va o‘quv jarayonini tushunishga yordam beradi, mustaqil ishingizni almashtirmaydi.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Йоги кист?",
+          "summary": "Йоги омӯзгори зеҳни сунъии Codechuman аст. Ӯ барои фаҳмидани барномасозӣ ва раванди омӯзиш ёрӣ медиҳад, аммо кори мустақили шуморо иваз намекунад.",
+          "content": "Йоги омӯзгори зеҳни сунъии Codechuman аст. Ӯ барои фаҳмидани барномасозӣ ва раванди омӯзиш ёрӣ медиҳад, аммо кори мустақили шуморо иваз намекунад.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Ýogi kim?",
+          "summary": "Ýogi Codechuman-yň emeli aň mugallymydyr. Ol programmirlemegi we okuw işini düşündirmäge kömek edýär, ýöne özbaşdak işiňiziň ornuny tutmaýar.",
+          "content": "Ýogi Codechuman-yň emeli aň mugallymydyr. Ol programmirlemegi we okuw işini düşündirmäge kömek edýär, ýöne özbaşdak işiňiziň ornuny tutmaýar.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Что умеет ИИ-учитель?",
+          "summary": "Учитель объясняет понятия программирования, помогает понять ошибки и выбрать следующий учебный шаг. Доступность конкретных действий проверяется отдельно.",
+          "content": "Учитель объясняет понятия программирования, помогает понять ошибки и выбрать следующий учебный шаг. Доступность конкретных действий проверяется отдельно.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "What can the AI teacher do?",
+          "summary": "The teacher explains programming concepts, helps you understand errors and identify the next learning step. Availability of specific actions is checked separately.",
+          "content": "The teacher explains programming concepts, helps you understand errors and identify the next learning step. Availability of specific actions is checked separately.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "ЖИ мұғалімі не істей алады?",
+          "summary": "Мұғалім бағдарламалау ұғымдарын түсіндіреді, қателерді түсінуге және келесі оқу қадамын таңдауға көмектеседі. Нақты әрекеттердің қолжетімділігі бөлек тексеріледі.",
+          "content": "Мұғалім бағдарламалау ұғымдарын түсіндіреді, қателерді түсінуге және келесі оқу қадамын таңдауға көмектеседі. Нақты әрекеттердің қолжетімділігі бөлек тексеріледі.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "ЖИ мугалими эмне кыла алат?",
+          "summary": "Мугалим программалоо түшүнүктөрүн түшүндүрүп, каталарды түшүнүүгө жана кийинки окуу кадамын тандоого жардам берет. Ар бир аракеттин жеткиликтүүлүгү өзүнчө текшерилет.",
+          "content": "Мугалим программалоо түшүнүктөрүн түшүндүрүп, каталарды түшүнүүгө жана кийинки окуу кадамын тандоого жардам берет. Ар бир аракеттин жеткиликтүүлүгү өзүнчө текшерилет.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "AI o‘qituvchi nimalarni qila oladi?",
+          "summary": "O‘qituvchi dasturlash tushunchalarini izohlaydi, xatolarni tushunishga va keyingi o‘quv qadamini tanlashga yordam beradi. Har bir amalning mavjudligi alohida tekshiriladi.",
+          "content": "O‘qituvchi dasturlash tushunchalarini izohlaydi, xatolarni tushunishga va keyingi o‘quv qadamini tanlashga yordam beradi. Har bir amalning mavjudligi alohida tekshiriladi.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯзгори зеҳни сунъӣ чӣ кор карда метавонад?",
+          "summary": "Омӯзгор мафҳумҳои барномасозиро шарҳ медиҳад, барои фаҳмидани хатоҳо ва интихоби қадами навбатӣ ёрӣ мерасонад. Дастрасии ҳар амал алоҳида санҷида мешавад.",
+          "content": "Омӯзгор мафҳумҳои барномасозиро шарҳ медиҳад, барои фаҳмидани хатоҳо ва интихоби қадами навбатӣ ёрӣ мерасонад. Дастрасии ҳар амал алоҳида санҷида мешавад.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Emeli aň mugallymy näme edip bilýär?",
+          "summary": "Mugallym programmirleme düşünjelerini düşündirýär, ýalňyşlara düşünmäge we indiki okuw ädimini saýlamaga kömek edýär. Her amalyň elýeterliligi aýratyn barlanýar.",
+          "content": "Mugallym programmirleme düşünjelerini düşündirýär, ýalňyşlara düşünmäge we indiki okuw ädimini saýlamaga kömek edýär. Her amalyň elýeterliligi aýratyn barlanýar.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.limitations",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Ограничения ИИ-учителя",
+          "summary": "Учитель работает в рамках программирования и обучения. Он не должен выполнять проверяемое задание вместо ученика, раскрывать скрытые ответы или обходить права доступа.",
+          "content": "Учитель работает в рамках программирования и обучения. Он не должен выполнять проверяемое задание вместо ученика, раскрывать скрытые ответы или обходить права доступа.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "AI teacher limitations",
+          "summary": "The teacher stays within programming and learning. It must not complete an assessed task for the learner, reveal hidden answers or bypass access rights.",
+          "content": "The teacher stays within programming and learning. It must not complete an assessed task for the learner, reveal hidden answers or bypass access rights.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "ЖИ мұғалімінің шектеулері",
+          "summary": "Мұғалім бағдарламалау және оқу шеңберінде жұмыс істейді. Ол бағаланатын тапсырманы оқушының орнына орындамауы, жасырын жауаптарды ашпауы және рұқсаттарды айналып өтпеуі тиіс.",
+          "content": "Мұғалім бағдарламалау және оқу шеңберінде жұмыс істейді. Ол бағаланатын тапсырманы оқушының орнына орындамауы, жасырын жауаптарды ашпауы және рұқсаттарды айналып өтпеуі тиіс.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "ЖИ мугалиминин чектөөлөрү",
+          "summary": "Мугалим программалоо жана окуу чегинде иштейт. Ал текшерилүүчү тапшырманы окуучунун ордуна аткарбашы, жашыруун жоопторду ачпашы жана уруксаттарды айланып өтпөшү керек.",
+          "content": "Мугалим программалоо жана окуу чегинде иштейт. Ал текшерилүүчү тапшырманы окуучунун ордуна аткарбашы, жашыруун жоопторду ачпашы жана уруксаттарды айланып өтпөшү керек.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "AI o‘qituvchining cheklovlari",
+          "summary": "O‘qituvchi dasturlash va ta’lim doirasida ishlaydi. U baholanadigan topshiriqni o‘quvchi o‘rniga bajarmasligi, yashirin javoblarni oshkor qilmasligi va ruxsatlarni chetlab o‘tmasligi kerak.",
+          "content": "O‘qituvchi dasturlash va ta’lim doirasida ishlaydi. U baholanadigan topshiriqni o‘quvchi o‘rniga bajarmasligi, yashirin javoblarni oshkor qilmasligi va ruxsatlarni chetlab o‘tmasligi kerak.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Маҳдудиятҳои омӯзгор",
+          "summary": "Омӯзгор дар доираи барномасозӣ ва омӯзиш кор мекунад. Ӯ набояд вазифаи санҷиширо ба ҷойи донишҷӯ иҷро кунад, ҷавобҳои пинҳониро ошкор созад ё иҷозатҳоро давр занад.",
+          "content": "Омӯзгор дар доираи барномасозӣ ва омӯзиш кор мекунад. Ӯ набояд вазифаи санҷиширо ба ҷойи донишҷӯ иҷро кунад, ҷавобҳои пинҳониро ошкор созад ё иҷозатҳоро давр занад.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Mugallymyň çäklendirmeleri",
+          "summary": "Mugallym programmirleme we okuw çäginde işleýär. Ol barlanýan ýumşy okuwçynyň ýerine etmeli däl, gizlin jogaplary açmaly däl we rugsatlary aýlanyp geçmeli däl.",
+          "content": "Mugallym programmirleme we okuw çäginde işleýär. Ol barlanýan ýumşy okuwçynyň ýerine etmeli däl, gizlin jogaplary açmaly däl we rugsatlary aýlanyp geçmeli däl.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.learning_process",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Как проходит обучение?",
+          "summary": "Определите учебную цель, изучайте уроки и выполняйте практические задания. Учитель помогает уточнить цель и объяснить материал. Справочный вопрос сам по себе не подтверждает учебное действие.",
+          "content": "Определите учебную цель, изучайте уроки и выполняйте практические задания. Учитель помогает уточнить цель и объяснить материал. Справочный вопрос сам по себе не подтверждает учебное действие.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "How does learning work?",
+          "summary": "Set a learning goal, study lessons and complete practical tasks. The teacher helps clarify the goal and explain the material. A help question alone does not confirm a learning action.",
+          "content": "Set a learning goal, study lessons and complete practical tasks. The teacher helps clarify the goal and explain the material. A help question alone does not confirm a learning action.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу қалай өтеді?",
+          "summary": "Оқу мақсатын анықтап, сабақтарды оқып, практикалық тапсырмаларды орындаңыз. Мұғалім мақсатты нақтылауға және материалды түсіндіруге көмектеседі. Анықтамалық сұрақ оқу әрекетін растамайды.",
+          "content": "Оқу мақсатын анықтап, сабақтарды оқып, практикалық тапсырмаларды орындаңыз. Мұғалім мақсатты нақтылауға және материалды түсіндіруге көмектеседі. Анықтамалық сұрақ оқу әрекетін растамайды.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу кандай өтөт?",
+          "summary": "Окуу максатын аныктап, сабактарды окуп, практикалык тапшырмаларды аткарыңыз. Мугалим максатты тактоого жана материалды түшүндүрүүгө жардам берет. Маалыматтык суроо окуу аракетин ырастабайт.",
+          "content": "Окуу максатын аныктап, сабактарды окуп, практикалык тапшырмаларды аткарыңыз. Мугалим максатты тактоого жана материалды түшүндүрүүгө жардам берет. Маалыматтык суроо окуу аракетин ырастабайт.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "O‘qish qanday kechadi?",
+          "summary": "O‘quv maqsadini belgilang, darslarni o‘rganing va amaliy topshiriqlarni bajaring. O‘qituvchi maqsadni aniqlashtiradi va materialni tushuntiradi. Yordam savoli o‘quv amalini tasdiqlamaydi.",
+          "content": "O‘quv maqsadini belgilang, darslarni o‘rganing va amaliy topshiriqlarni bajaring. O‘qituvchi maqsadni aniqlashtiradi va materialni tushuntiradi. Yordam savoli o‘quv amalini tasdiqlamaydi.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯзиш чӣ гуна мегузарад?",
+          "summary": "Ҳадафи омӯзишро муайян кунед, дарсҳоро омӯзед ва машқҳоро иҷро кунед. Омӯзгор дар равшан кардани ҳадаф ва фаҳмидани мавод ёрӣ медиҳад. Саволи маълумотӣ амали омӯзишро тасдиқ намекунад.",
+          "content": "Ҳадафи омӯзишро муайян кунед, дарсҳоро омӯзед ва машқҳоро иҷро кунед. Омӯзгор дар равшан кардани ҳадаф ва фаҳмидани мавод ёрӣ медиҳад. Саволи маълумотӣ амали омӯзишро тасдиқ намекунад.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw nähili geçýär?",
+          "summary": "Okuw maksadyňyzy kesgitläň, sapaklary öwreniň we amaly ýumuşlary ýerine ýetiriň. Mugallym maksady anyklamaga we mazmuny düşündirmäge kömek edýär. Kömek soragy okuw amalyny tassyklamaýar.",
+          "content": "Okuw maksadyňyzy kesgitläň, sapaklary öwreniň we amaly ýumuşlary ýerine ýetiriň. Mugallym maksady anyklamaga we mazmuny düşündirmäge kömek edýär. Kömek soragy okuw amalyny tassyklamaýar.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.availability",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Доступность функций",
+          "summary": "Возможность выполнить действие зависит от вашей роли, учебного контекста и действующих разрешений. Справочная статья не выдаёт разрешений и не подтверждает доступность конкретной операции.",
+          "content": "Возможность выполнить действие зависит от вашей роли, учебного контекста и действующих разрешений. Справочная статья не выдаёт разрешений и не подтверждает доступность конкретной операции.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Feature availability",
+          "summary": "Whether an action can be performed depends on your role, learning context and current permissions. A help article neither grants permissions nor confirms the availability of a specific operation.",
+          "content": "Whether an action can be performed depends on your role, learning context and current permissions. A help article neither grants permissions nor confirms the availability of a specific operation.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Функциялардың қолжетімділігі",
+          "summary": "Әрекет мүмкіндігі рөліңізге, оқу контексіне және қолданыстағы рұқсаттарға байланысты. Анықтамалық мақала рұқсат бермейді және нақты операцияның қолжетімділігін растамайды.",
+          "content": "Әрекет мүмкіндігі рөліңізге, оқу контексіне және қолданыстағы рұқсаттарға байланысты. Анықтамалық мақала рұқсат бермейді және нақты операцияның қолжетімділігін растамайды.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Функциялардын жеткиликтүүлүгү",
+          "summary": "Аракеттин мүмкүнчүлүгү ролуңузга, окуу контекстине жана учурдагы уруксаттарга байланыштуу. Маалыматтык макала уруксат бербейт жана операциянын жеткиликтүүлүгүн ырастабайт.",
+          "content": "Аракеттин мүмкүнчүлүгү ролуңузга, окуу контекстине жана учурдагы уруксаттарга байланыштуу. Маалыматтык макала уруксат бербейт жана операциянын жеткиликтүүлүгүн ырастабайт.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Funksiyalar mavjudligi",
+          "summary": "Amalni bajarish rolingiz, o‘quv holati va joriy ruxsatlarga bog‘liq. Yordam maqolasi ruxsat bermaydi va muayyan amal mavjudligini tasdiqlamaydi.",
+          "content": "Amalni bajarish rolingiz, o‘quv holati va joriy ruxsatlarga bog‘liq. Yordam maqolasi ruxsat bermaydi va muayyan amal mavjudligini tasdiqlamaydi.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Дастрасии имкониятҳо",
+          "summary": "Имкони иҷрои амал ба нақш, вазъи омӯзиш ва иҷозатҳои ҷорӣ вобаста аст. Мақолаи маълумотӣ иҷозат намедиҳад ва дастрасии амали мушаххасро тасдиқ намекунад.",
+          "content": "Имкони иҷрои амал ба нақш, вазъи омӯзиш ва иҷозатҳои ҷорӣ вобаста аст. Мақолаи маълумотӣ иҷозат намедиҳад ва дастрасии амали мушаххасро тасдиқ намекунад.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Funksiýalaryň elýeterliligi",
+          "summary": "Amaly ýerine ýetirmek roluňyza, okuw ýagdaýyna we häzirki rugsatlara bagly. Kömek makalasy rugsat bermeýär we anyk amalyň elýeterliligini tassyklamaýar.",
+          "content": "Amaly ýerine ýetirmek roluňyza, okuw ýagdaýyna we häzirki rugsatlara bagly. Kömek makalasy rugsat bermeýär we anyk amalyň elýeterliligini tassyklamaýar.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "auth.password_reset",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Восстановление пароля",
+          "summary": "На странице входа откройте восстановление пароля. Укажите адрес своей учётной записи и следуйте инструкциям. Не сообщайте код восстановления или новый пароль учителю либо другим пользователям.",
+          "content": "На странице входа откройте восстановление пароля. Укажите адрес своей учётной записи и следуйте инструкциям. Не сообщайте код восстановления или новый пароль учителю либо другим пользователям.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Password recovery",
+          "summary": "Open password recovery on the sign-in page. Enter your own account email and follow the instructions. Never share recovery codes or your new password with the teacher or other users.",
+          "content": "Open password recovery on the sign-in page. Enter your own account email and follow the instructions. Never share recovery codes or your new password with the teacher or other users.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Құпиясөзді қалпына келтіру",
+          "summary": "Кіру бетінде құпиясөзді қалпына келтіруді ашыңыз. Тіркелгіңіздің электрондық поштасын көрсетіп, нұсқауларды орындаңыз. Қалпына келтіру кодын немесе жаңа құпиясөзді мұғалімге не өзгелерге айтпаңыз.",
+          "content": "Кіру бетінде құпиясөзді қалпына келтіруді ашыңыз. Тіркелгіңіздің электрондық поштасын көрсетіп, нұсқауларды орындаңыз. Қалпына келтіру кодын немесе жаңа құпиясөзді мұғалімге не өзгелерге айтпаңыз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Сырсөздү калыбына келтирүү",
+          "summary": "Кирүү барагынан сырсөздү калыбына келтирүүнү ачыңыз. Аккаунтуңуздун электрондук почтасын жазып, көрсөтмөлөрдү аткарыңыз. Кодду же жаңы сырсөздү мугалимге же башкаларга айтпаңыз.",
+          "content": "Кирүү барагынан сырсөздү калыбына келтирүүнү ачыңыз. Аккаунтуңуздун электрондук почтасын жазып, көрсөтмөлөрдү аткарыңыз. Кодду же жаңы сырсөздү мугалимге же башкаларга айтпаңыз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Parolni tiklash",
+          "summary": "Kirish sahifasida parolni tiklashni oching. Hisobingiz elektron pochtasini kiriting va ko‘rsatmalarga amal qiling. Tiklash kodi yoki yangi parolni o‘qituvchiga yoki boshqalarga bermang.",
+          "content": "Kirish sahifasida parolni tiklashni oching. Hisobingiz elektron pochtasini kiriting va ko‘rsatmalarga amal qiling. Tiklash kodi yoki yangi parolni o‘qituvchiga yoki boshqalarga bermang.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Барқарор кардани рамз",
+          "summary": "Дар саҳифаи воридшавӣ барқароркунии рамзро кушоед. Почтаи электронии ҳисоби худро ворид кунед ва дастурҳоро иҷро намоед. Рамз ё коди барқароркуниро ба омӯзгор ё дигарон надиҳед.",
+          "content": "Дар саҳифаи воридшавӣ барқароркунии рамзро кушоед. Почтаи электронии ҳисоби худро ворид кунед ва дастурҳоро иҷро намоед. Рамз ё коди барқароркуниро ба омӯзгор ё дигарон надиҳед.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Açarsözi dikeltmek",
+          "summary": "Giriş sahypasynda açarsözi dikeltmegi açyň. Hasabyňyzyň elektron poçtasyny ýazyň we görkezmelere eýeriň. Dikeldiş koduny ýa-da täze açarsözi mugallyma ýa başgalara aýtmaň.",
+          "content": "Giriş sahypasynda açarsözi dikeltmegi açyň. Hasabyňyzyň elektron poçtasyny ýazyň we görkezmelere eýeriň. Dikeldiş koduny ýa-da täze açarsözi mugallyma ýa başgalara aýtmaň.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "auth.login",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Вход в аккаунт",
+          "summary": "Откройте страницу входа и используйте данные своей учётной записи. Если вход не удаётся из-за забытого пароля, воспользуйтесь восстановлением.",
+          "content": "Откройте страницу входа и используйте данные своей учётной записи. Если вход не удаётся из-за забытого пароля, воспользуйтесь восстановлением.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Sign in",
+          "summary": "Open the sign-in page and use your own account credentials. If you have forgotten your password, use password recovery.",
+          "content": "Open the sign-in page and use your own account credentials. If you have forgotten your password, use password recovery.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Тіркелгіге кіру",
+          "summary": "Кіру бетін ашып, өз тіркелгіңіздің деректерін пайдаланыңыз. Құпиясөзді ұмытсаңыз, қалпына келтіруді қолданыңыз.",
+          "content": "Кіру бетін ашып, өз тіркелгіңіздің деректерін пайдаланыңыз. Құпиясөзді ұмытсаңыз, қалпына келтіруді қолданыңыз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Аккаунтка кирүү",
+          "summary": "Кирүү барагын ачып, өз аккаунтуңуздун маалыматын колдонуңуз. Сырсөздү унутсаңыз, калыбына келтирүүнү колдонуңуз.",
+          "content": "Кирүү барагын ачып, өз аккаунтуңуздун маалыматын колдонуңуз. Сырсөздү унутсаңыз, калыбына келтирүүнү колдонуңуз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Hisobga kirish",
+          "summary": "Kirish sahifasini oching va o‘z hisobingiz ma’lumotlaridan foydalaning. Parolni unutgan bo‘lsangiz, uni tiklang.",
+          "content": "Kirish sahifasini oching va o‘z hisobingiz ma’lumotlaridan foydalaning. Parolni unutgan bo‘lsangiz, uni tiklang.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Воридшавӣ ба ҳисоб",
+          "summary": "Саҳифаи воридшавиро кушоед ва маълумоти ҳисоби худро истифода баред. Агар рамзро фаромӯш кардед, онро барқарор кунед.",
+          "content": "Саҳифаи воридшавиро кушоед ва маълумоти ҳисоби худро истифода баред. Агар рамзро фаромӯш кардед, онро барқарор кунед.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Hasaba girmek",
+          "summary": "Giriş sahypasyny açyň we öz hasabyňyzyň maglumatlaryny ulanyň. Açarsözi ýatdan çykaran bolsaňyz, ony dikeldiň.",
+          "content": "Giriş sahypasyny açyň we öz hasabyňyzyň maglumatlaryny ulanyň. Açarsözi ýatdan çykaran bolsaňyz, ony dikeldiň.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "auth.register",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Регистрация",
+          "summary": "Откройте форму регистрации и следуйте её инструкциям. Используйте собственный адрес электронной почты и уникальный пароль.",
+          "content": "Откройте форму регистрации и следуйте её инструкциям. Используйте собственный адрес электронной почты и уникальный пароль.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Registration",
+          "summary": "Open the registration form and follow its instructions. Use your own email address and a unique password.",
+          "content": "Open the registration form and follow its instructions. Use your own email address and a unique password.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Тіркелу",
+          "summary": "Тіркелу нысанын ашып, нұсқауларды орындаңыз. Өз электрондық поштаңызды және бірегей құпиясөзді пайдаланыңыз.",
+          "content": "Тіркелу нысанын ашып, нұсқауларды орындаңыз. Өз электрондық поштаңызды және бірегей құпиясөзді пайдаланыңыз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Катталуу",
+          "summary": "Катталуу формасын ачып, көрсөтмөлөрдү аткарыңыз. Өз электрондук почтаңызды жана уникалдуу сырсөздү колдонуңуз.",
+          "content": "Катталуу формасын ачып, көрсөтмөлөрдү аткарыңыз. Өз электрондук почтаңызды жана уникалдуу сырсөздү колдонуңуз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Ro‘yxatdan o‘tish",
+          "summary": "Ro‘yxatdan o‘tish shaklini oching va ko‘rsatmalarga amal qiling. O‘z elektron pochtangiz va noyob paroldan foydalaning.",
+          "content": "Ro‘yxatdan o‘tish shaklini oching va ko‘rsatmalarga amal qiling. O‘z elektron pochtangiz va noyob paroldan foydalaning.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Сабти ном",
+          "summary": "Шакли сабти номро кушоед ва дастурҳоро иҷро кунед. Почтаи электронии худ ва рамзи нодирро истифода баред.",
+          "content": "Шакли сабти номро кушоед ва дастурҳоро иҷро кунед. Почтаи электронии худ ва рамзи нодирро истифода баред.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Hasaba alynmak",
+          "summary": "Hasaba alyş formasyny açyň we görkezmelere eýeriň. Öz elektron poçtaňyzy we özboluşly açarsözi ulanyň.",
+          "content": "Hasaba alyş formasyny açyň we görkezmelere eýeriň. Öz elektron poçtaňyzy we özboluşly açarsözi ulanyň.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "course.catalog",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Каталог курсов",
+          "summary": "В каталоге представлены доступные курсы. Откройте интересующий курс, чтобы изучить его описание и содержание. Доступ к учебным материалам определяется правилами курса.",
+          "content": "В каталоге представлены доступные курсы. Откройте интересующий курс, чтобы изучить его описание и содержание. Доступ к учебным материалам определяется правилами курса.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Course catalog",
+          "summary": "The catalog lists available courses. Open a course to review its description and contents. Access to learning materials is governed by course rules.",
+          "content": "The catalog lists available courses. Open a course to review its description and contents. Access to learning materials is governed by course rules.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Курстар каталогы",
+          "summary": "Каталогта қолжетімді курстар көрсетіледі. Сипаттамасы мен мазмұнын көру үшін курсты ашыңыз. Оқу материалдарына қолжетімділік курс ережелерімен анықталады.",
+          "content": "Каталогта қолжетімді курстар көрсетіледі. Сипаттамасы мен мазмұнын көру үшін курсты ашыңыз. Оқу материалдарына қолжетімділік курс ережелерімен анықталады.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Курстар каталогу",
+          "summary": "Каталогдо жеткиликтүү курстар көрсөтүлөт. Сүрөттөмөсүн жана мазмунун көрүү үчүн курсту ачыңыз. Окуу материалдарына жетүү курс эрежелерине жараша болот.",
+          "content": "Каталогдо жеткиликтүү курстар көрсөтүлөт. Сүрөттөмөсүн жана мазмунун көрүү үчүн курсту ачыңыз. Окуу материалдарына жетүү курс эрежелерине жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Kurslar katalogi",
+          "summary": "Katalogda mavjud kurslar ko‘rsatiladi. Tavsifi va mazmunini ko‘rish uchun kursni oching. Materiallarga kirish kurs qoidalariga bog‘liq.",
+          "content": "Katalogda mavjud kurslar ko‘rsatiladi. Tavsifi va mazmunini ko‘rish uchun kursni oching. Materiallarga kirish kurs qoidalariga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Феҳристи курсҳо",
+          "summary": "Дар феҳрист курсҳои дастрас нишон дода мешаванд. Барои дидани тавсиф ва муҳтаво курсро кушоед. Дастрасӣ ба мавод аз қоидаҳои курс вобаста аст.",
+          "content": "Дар феҳрист курсҳои дастрас нишон дода мешаванд. Барои дидани тавсиф ва муҳтаво курсро кушоед. Дастрасӣ ба мавод аз қоидаҳои курс вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Kurslaryň katalogy",
+          "summary": "Katalogda elýeterli kurslar görkezilýär. Beýanyny we mazmunyny görmek üçin kursy açyň. Okuw materiallaryna giriş kurs düzgünlerine bagly.",
+          "content": "Katalogda elýeterli kurslar görkezilýär. Beýanyny we mazmunyny görmek üçin kursy açyň. Okuw materiallaryna giriş kurs düzgünlerine bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "course.selection",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Как выбрать курс?",
+          "summary": "Сопоставьте содержание курса со своей целью и текущим уровнем знаний. Вы можете обсудить выбор с ИИ-учителем. Просьба объяснить выбор не означает запись на курс.",
+          "content": "Сопоставьте содержание курса со своей целью и текущим уровнем знаний. Вы можете обсудить выбор с ИИ-учителем. Просьба объяснить выбор не означает запись на курс.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Choosing a course",
+          "summary": "Compare the course contents with your goal and current knowledge. You can discuss the choice with the AI teacher. Asking for an explanation does not enroll you.",
+          "content": "Compare the course contents with your goal and current knowledge. You can discuss the choice with the AI teacher. Asking for an explanation does not enroll you.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Курсты қалай таңдау керек?",
+          "summary": "Курс мазмұнын мақсатыңызбен және білім деңгейіңізбен салыстырыңыз. Таңдауды ЖИ мұғалімімен талқылай аласыз. Түсіндіруді сұрау курсқа тіркелу емес.",
+          "content": "Курс мазмұнын мақсатыңызбен және білім деңгейіңізбен салыстырыңыз. Таңдауды ЖИ мұғалімімен талқылай аласыз. Түсіндіруді сұрау курсқа тіркелу емес.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Курсту кантип тандоо керек?",
+          "summary": "Курстун мазмунун максатыңызга жана билим деңгээлиңизге салыштырыңыз. Тандоону ЖИ мугалими менен талкууласаңыз болот. Түшүндүрмө суроо курска жазылуу эмес.",
+          "content": "Курстун мазмунун максатыңызга жана билим деңгээлиңизге салыштырыңыз. Тандоону ЖИ мугалими менен талкууласаңыз болот. Түшүндүрмө суроо курска жазылуу эмес.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Kursni qanday tanlash kerak?",
+          "summary": "Kurs mazmunini maqsadingiz va bilim darajangiz bilan solishtiring. Tanlovni AI o‘qituvchi bilan muhokama qiling. Tushuntirish so‘rash kursga yozilish emas.",
+          "content": "Kurs mazmunini maqsadingiz va bilim darajangiz bilan solishtiring. Tanlovni AI o‘qituvchi bilan muhokama qiling. Tushuntirish so‘rash kursga yozilish emas.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Чӣ гуна курс интихоб кардан лозим?",
+          "summary": "Муҳтавои курсро бо ҳадаф ва сатҳи донишатон муқоиса кунед. Интихобро бо омӯзгори зеҳни сунъӣ муҳокима кардан мумкин аст. Дархости шарҳ сабти ном ба курс нест.",
+          "content": "Муҳтавои курсро бо ҳадаф ва сатҳи донишатон муқоиса кунед. Интихобро бо омӯзгори зеҳни сунъӣ муҳокима кардан мумкин аст. Дархости шарҳ сабти ном ба курс нест.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Kursy nädip saýlamaly?",
+          "summary": "Kursuň mazmunyny maksadyňyz we bilim derejäňiz bilen deňeşdiriň. Saýlawy mugallym bilen ara alyp maslahatlaşyp bilersiňiz. Düşündiriş soramak kursa ýazylmak däldir.",
+          "content": "Kursuň mazmunyny maksadyňyz we bilim derejäňiz bilen deňeşdiriň. Saýlawy mugallym bilen ara alyp maslahatlaşyp bilersiňiz. Düşündiriş soramak kursa ýazylmak däldir.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "lesson.study",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Работа с уроком",
+          "summary": "Изучайте теорию и примеры урока, затем выполняйте предусмотренные упражнения. Если понятие непонятно, задайте учителю конкретный вопрос о материале.",
+          "content": "Изучайте теорию и примеры урока, затем выполняйте предусмотренные упражнения. Если понятие непонятно, задайте учителю конкретный вопрос о материале.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Studying a lesson",
+          "summary": "Study the lesson theory and examples, then complete the relevant exercises. If a concept is unclear, ask the teacher a specific question about the material.",
+          "content": "Study the lesson theory and examples, then complete the relevant exercises. If a concept is unclear, ask the teacher a specific question about the material.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Сабақты оқу",
+          "summary": "Сабақтың теориясы мен мысалдарын оқып, тиісті жаттығуларды орындаңыз. Ұғым түсініксіз болса, мұғалімге материал бойынша нақты сұрақ қойыңыз.",
+          "content": "Сабақтың теориясы мен мысалдарын оқып, тиісті жаттығуларды орындаңыз. Ұғым түсініксіз болса, мұғалімге материал бойынша нақты сұрақ қойыңыз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Сабакты окуу",
+          "summary": "Сабактын теориясын жана мисалдарын окуп, тиешелүү көнүгүүлөрдү аткарыңыз. Түшүнүк белгисиз болсо, мугалимге материал боюнча так суроо бериңиз.",
+          "content": "Сабактын теориясын жана мисалдарын окуп, тиешелүү көнүгүүлөрдү аткарыңыз. Түшүнүк белгисиз болсо, мугалимге материал боюнча так суроо бериңиз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Darsni o‘rganish",
+          "summary": "Dars nazariyasi va misollarini o‘rganing, so‘ng tegishli mashqlarni bajaring. Tushuncha noaniq bo‘lsa, o‘qituvchiga material bo‘yicha aniq savol bering.",
+          "content": "Dars nazariyasi va misollarini o‘rganing, so‘ng tegishli mashqlarni bajaring. Tushuncha noaniq bo‘lsa, o‘qituvchiga material bo‘yicha aniq savol bering.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Омӯхтани дарс",
+          "summary": "Назария ва мисолҳои дарсро омӯзед, сипас машқҳоро иҷро кунед. Агар мафҳуме нофаҳмо бошад, ба омӯзгор саволи мушаххас диҳед.",
+          "content": "Назария ва мисолҳои дарсро омӯзед, сипас машқҳоро иҷро кунед. Агар мафҳуме нофаҳмо бошад, ба омӯзгор саволи мушаххас диҳед.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Sapagy öwrenmek",
+          "summary": "Sapagyň nazaryýetini we mysallaryny öwreniň, soň degişli maşklary ýerine ýetiriň. Düşünje düşnüksiz bolsa, mugallyma mazmun barada anyk sorag beriň.",
+          "content": "Sapagyň nazaryýetini we mysallaryny öwreniň, soň degişli maşklary ýerine ýetiriň. Düşünje düşnüksiz bolsa, mugallyma mazmun barada anyk sorag beriň.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "task.practice",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Практические задания",
+          "summary": "Внимательно прочитайте условие задания, напишите собственное решение и отправьте его на предусмотренную проверку. Используйте подсказки для понимания ошибок, а не для получения готового ответа.",
+          "content": "Внимательно прочитайте условие задания, напишите собственное решение и отправьте его на предусмотренную проверку. Используйте подсказки для понимания ошибок, а не для получения готового ответа.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Practical tasks",
+          "summary": "Read the task requirements, write your own solution and submit it through the provided verification process. Use hints to understand errors, not to obtain the finished answer.",
+          "content": "Read the task requirements, write your own solution and submit it through the provided verification process. Use hints to understand errors, not to obtain the finished answer.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Практикалық тапсырмалар",
+          "summary": "Тапсырма шартын мұқият оқып, өз шешіміңізді жазып, көзделген тексеруге жіберіңіз. Дайын жауап алу үшін емес, қателерді түсіну үшін кеңестерді пайдаланыңыз.",
+          "content": "Тапсырма шартын мұқият оқып, өз шешіміңізді жазып, көзделген тексеруге жіберіңіз. Дайын жауап алу үшін емес, қателерді түсіну үшін кеңестерді пайдаланыңыз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Практикалык тапшырмалар",
+          "summary": "Тапшырманын шартын окуп, өз чечимиңизди жазыңыз жана каралган текшерүүгө жөнөтүңүз. Даяр жооп алуу үчүн эмес, каталарды түшүнүү үчүн кеңештерди колдонуңуз.",
+          "content": "Тапшырманын шартын окуп, өз чечимиңизди жазыңыз жана каралган текшерүүгө жөнөтүңүз. Даяр жооп алуу үчүн эмес, каталарды түшүнүү үчүн кеңештерди колдонуңуз.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Amaliy topshiriqlar",
+          "summary": "Topshiriq shartini o‘qing, o‘z yechimingizni yozing va belgilangan tekshiruvga yuboring. Maslahatlardan tayyor javob olish uchun emas, xatolarni tushunish uchun foydalaning.",
+          "content": "Topshiriq shartini o‘qing, o‘z yechimingizni yozing va belgilangan tekshiruvga yuboring. Maslahatlardan tayyor javob olish uchun emas, xatolarni tushunish uchun foydalaning.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Супоришҳои амалӣ",
+          "summary": "Шарти супоришро хонед, ҳалли худро нависед ва ба санҷиши пешбинишуда фиристед. Аз маслиҳатҳо барои фаҳмидани хатоҳо истифода баред, на барои ҷавоби тайёр.",
+          "content": "Шарти супоришро хонед, ҳалли худро нависед ва ба санҷиши пешбинишуда фиристед. Аз маслиҳатҳо барои фаҳмидани хатоҳо истифода баред, на барои ҷавоби тайёр.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Amaly ýumuşlar",
+          "summary": "Ýumşuň şertini okaň, öz çözgüdiňizi ýazyň we bellenen barlaga iberiň. Maslahatlary taýýar jogap almak üçin däl, ýalňyşlara düşünmek üçin ulanyň.",
+          "content": "Ýumşuň şertini okaň, öz çözgüdiňizi ýazyň we bellenen barlaga iberiň. Maslahatlary taýýar jogap almak üçin däl, ýalňyşlara düşünmek üçin ulanyň.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "test.diagnostics",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Диагностика знаний",
+          "summary": "Диагностика помогает определить, какие темы уже понятны, а какие следует изучить. Отвечайте самостоятельно: результат используется для выбора дальнейшего учебного маршрута, когда такая диагностика предусмотрена.",
+          "content": "Диагностика помогает определить, какие темы уже понятны, а какие следует изучить. Отвечайте самостоятельно: результат используется для выбора дальнейшего учебного маршрута, когда такая диагностика предусмотрена.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Knowledge assessment",
+          "summary": "Assessment helps identify topics you understand and those you need to study. Answer independently: the result helps choose the next learning route when an assessment is provided.",
+          "content": "Assessment helps identify topics you understand and those you need to study. Answer independently: the result helps choose the next learning route when an assessment is provided.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Білім диагностикасы",
+          "summary": "Диагностика түсінікті және қосымша оқуды қажет ететін тақырыптарды анықтайды. Өз бетіңізше жауап беріңіз: диагностика көзделген жағдайда нәтиже келесі оқу бағытын таңдауға көмектеседі.",
+          "content": "Диагностика түсінікті және қосымша оқуды қажет ететін тақырыптарды анықтайды. Өз бетіңізше жауап беріңіз: диагностика көзделген жағдайда нәтиже келесі оқу бағытын таңдауға көмектеседі.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Билимди диагностикалоо",
+          "summary": "Диагностика түшүнгөн жана дагы окуу керек болгон темаларды аныктайт. Өз алдынча жооп бериңиз: диагностика каралса, натыйжа кийинки окуу жолун тандоого жардам берет.",
+          "content": "Диагностика түшүнгөн жана дагы окуу керек болгон темаларды аныктайт. Өз алдынча жооп бериңиз: диагностика каралса, натыйжа кийинки окуу жолун тандоого жардам берет.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Bilim diagnostikasi",
+          "summary": "Diagnostika tushunilgan va o‘rganish kerak bo‘lgan mavzularni aniqlaydi. Mustaqil javob bering: diagnostika mavjud bo‘lsa, natija keyingi o‘quv yo‘lini tanlashga yordam beradi.",
+          "content": "Diagnostika tushunilgan va o‘rganish kerak bo‘lgan mavzularni aniqlaydi. Mustaqil javob bering: diagnostika mavjud bo‘lsa, natija keyingi o‘quv yo‘lini tanlashga yordam beradi.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Арзёбии дониш",
+          "summary": "Арзёбӣ мавзӯъҳои фаҳмида ва мавзӯъҳои омӯхтаниро муайян мекунад. Мустақилона ҷавоб диҳед: натиҷа барои интихоби роҳи минбаъда, агар арзёбӣ пешбинӣ шуда бошад, ёрӣ медиҳад.",
+          "content": "Арзёбӣ мавзӯъҳои фаҳмида ва мавзӯъҳои омӯхтаниро муайян мекунад. Мустақилона ҷавоб диҳед: натиҷа барои интихоби роҳи минбаъда, агар арзёбӣ пешбинӣ шуда бошад, ёрӣ медиҳад.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Bilimi bahalandyrmak",
+          "summary": "Bahalandyrmak düşnükli we öwrenilmeli temalary kesgitleýär. Özbaşdak jogap beriň: synag göz öňünde tutulan bolsa, netije indiki okuw ýoluny saýlamaga kömek edýär.",
+          "content": "Bahalandyrmak düşnükli we öwrenilmeli temalary kesgitleýär. Özbaşdak jogap beriň: synag göz öňünde tutulan bolsa, netije indiki okuw ýoluny saýlamaga kömek edýär.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "tz.specification",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Техническое задание проекта",
+          "summary": "Техническое задание описывает цель проекта, требования и задачи. Перед работой изучите требования выбранного проекта. Самостоятельный и направляемый режимы могут иметь разные правила прохождения.",
+          "content": "Техническое задание описывает цель проекта, требования и задачи. Перед работой изучите требования выбранного проекта. Самостоятельный и направляемый режимы могут иметь разные правила прохождения.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Project specification",
+          "summary": "A specification describes a project's goal, requirements and tasks. Review the selected project's requirements before starting. Self-directed and guided modes may have different progression rules.",
+          "content": "A specification describes a project's goal, requirements and tasks. Review the selected project's requirements before starting. Self-directed and guided modes may have different progression rules.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Жобаның техникалық тапсырмасы",
+          "summary": "Техникалық тапсырма жобаның мақсатын, талаптары мен міндеттерін сипаттайды. Жұмыс басталар алдында таңдалған жобаның талаптарын оқыңыз. Өздік және бағытталған режимдердің өту ережелері әртүрлі болуы мүмкін.",
+          "content": "Техникалық тапсырма жобаның мақсатын, талаптары мен міндеттерін сипаттайды. Жұмыс басталар алдында таңдалған жобаның талаптарын оқыңыз. Өздік және бағытталған режимдердің өту ережелері әртүрлі болуы мүмкін.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Долбоордун техникалык тапшырмасы",
+          "summary": "Техникалык тапшырма долбоордун максатын, талаптарын жана тапшырмаларын сүрөттөйт. Ишти баштаардан мурда тандалган долбоордун талаптарын окуңуз. Өз алдынча жана багытталган режимдердин эрежелери ар башка болушу мүмкүн.",
+          "content": "Техникалык тапшырма долбоордун максатын, талаптарын жана тапшырмаларын сүрөттөйт. Ишти баштаардан мурда тандалган долбоордун талаптарын окуңуз. Өз алдынча жана багытталган режимдердин эрежелери ар башка болушу мүмкүн.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Loyiha texnik topshirig‘i",
+          "summary": "Texnik topshiriq loyiha maqsadi, talablari va vazifalarini bayon qiladi. Boshlashdan oldin tanlangan loyiha talablarini o‘rganing. Mustaqil va yo‘naltirilgan rejimlarning qoidalari farq qilishi mumkin.",
+          "content": "Texnik topshiriq loyiha maqsadi, talablari va vazifalarini bayon qiladi. Boshlashdan oldin tanlangan loyiha talablarini o‘rganing. Mustaqil va yo‘naltirilgan rejimlarning qoidalari farq qilishi mumkin.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Супориши техникии лоиҳа",
+          "summary": "Супориши техникӣ ҳадаф, талабот ва вазифаҳои лоиҳаро тавсиф мекунад. Пеш аз оғоз талаботи лоиҳаи интихобшударо омӯзед. Реҷаҳои мустақилона ва роҳнамоишуда метавонанд қоидаҳои гуногун дошта бошанд.",
+          "content": "Супориши техникӣ ҳадаф, талабот ва вазифаҳои лоиҳаро тавсиф мекунад. Пеш аз оғоз талаботи лоиҳаи интихобшударо омӯзед. Реҷаҳои мустақилона ва роҳнамоишуда метавонанд қоидаҳои гуногун дошта бошанд.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Taslamanyň tehniki ýumşy",
+          "summary": "Tehniki ýumuş taslamanyň maksadyny, talaplaryny we ýumuşlaryny beýan edýär. Başlamazdan öň saýlanan taslamanyň talaplaryny öwreniň. Özbaşdak we ugrukdyrylýan tertipleriň düzgünleri tapawutlanyp biler.",
+          "content": "Tehniki ýumuş taslamanyň maksadyny, talaplaryny we ýumuşlaryny beýan edýär. Başlamazdan öň saýlanan taslamanyň talaplaryny öwreniň. Özbaşdak we ugrukdyrylýan tertipleriň düzgünleri tapawutlanyp biler.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "calendar.events",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Учебный календарь",
+          "summary": "Календарь показывает доступные вам учебные события и расписание. Откройте событие, чтобы ознакомиться с его деталями. Возможность изменения зависит от разрешений и владельца события.",
+          "content": "Календарь показывает доступные вам учебные события и расписание. Откройте событие, чтобы ознакомиться с его деталями. Возможность изменения зависит от разрешений и владельца события.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Learning calendar",
+          "summary": "The calendar shows your accessible learning events and schedule. Open an event to review its details. Editing depends on permissions and event ownership.",
+          "content": "The calendar shows your accessible learning events and schedule. Open an event to review its details. Editing depends on permissions and event ownership.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу күнтізбесі",
+          "summary": "Күнтізбе сізге қолжетімді оқу оқиғалары мен кестені көрсетеді. Мәліметтерін көру үшін оқиғаны ашыңыз. Өзгерту мүмкіндігі рұқсаттар мен оқиға иесіне байланысты.",
+          "content": "Күнтізбе сізге қолжетімді оқу оқиғалары мен кестені көрсетеді. Мәліметтерін көру үшін оқиғаны ашыңыз. Өзгерту мүмкіндігі рұқсаттар мен оқиға иесіне байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу календары",
+          "summary": "Календарь сизге жеткиликтүү окуу окуяларын жана жадыбалды көрсөтөт. Маалыматын көрүү үчүн окуяны ачыңыз. Өзгөртүү уруксаттарга жана окуянын ээсине байланыштуу.",
+          "content": "Календарь сизге жеткиликтүү окуу окуяларын жана жадыбалды көрсөтөт. Маалыматын көрүү үчүн окуяны ачыңыз. Өзгөртүү уруксаттарга жана окуянын ээсине байланыштуу.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv taqvimi",
+          "summary": "Taqvim sizga mavjud o‘quv tadbirlari va jadvalni ko‘rsatadi. Tafsilotlarni ko‘rish uchun tadbirni oching. O‘zgartirish ruxsatlar va tadbir egasiga bog‘liq.",
+          "content": "Taqvim sizga mavjud o‘quv tadbirlari va jadvalni ko‘rsatadi. Tafsilotlarni ko‘rish uchun tadbirni oching. O‘zgartirish ruxsatlar va tadbir egasiga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Тақвими омӯзиш",
+          "summary": "Тақвим рӯйдодҳои омӯзишӣ ва ҷадвали ба шумо дастрасро нишон медиҳад. Барои дидани тафсилот рӯйдодро кушоед. Тағйирот ба иҷозатҳо ва соҳиби рӯйдод вобаста аст.",
+          "content": "Тақвим рӯйдодҳои омӯзишӣ ва ҷадвали ба шумо дастрасро нишон медиҳад. Барои дидани тафсилот рӯйдодро кушоед. Тағйирот ба иҷозатҳо ва соҳиби рӯйдод вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw senenamasy",
+          "summary": "Senenama size elýeterli okuw wakalaryny we tertibi görkezýär. Maglumatlary görmek üçin wakany açyň. Üýtgetmek rugsatlara we wakanyň eýesine bagly.",
+          "content": "Senenama size elýeterli okuw wakalaryny we tertibi görkezýär. Maglumatlary görmek üçin wakany açyň. Üýtgetmek rugsatlara we wakanyň eýesine bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    }
+  ]
+}
