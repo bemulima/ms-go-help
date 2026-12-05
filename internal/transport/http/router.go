@@ -21,6 +21,8 @@ type Identity interface{ Verify(context.Context,string)(domain.Session,error) }
 type Dependencies struct {
 	Reader resolution.Service
 	Editor domain.EditorialStore
+	Usage domain.UsageRecorder
+	Analytics domain.AnalyticsReader
 	Identity Identity
 	TeacherToken string
 	MCPToken string
@@ -113,7 +115,9 @@ func(a api)readRoutes(mux *http.ServeMux,private bool){
 	mux.HandleFunc("GET /topics/{code}/related",project("related","code"))
 	search:=func(w http.ResponseWriter,r *http.Request,permission string,in domain.ReadRequest,one bool){
 		p,err:=a.readScope(r,private,permission);if err!=nil{fail(w,err);return}
-		out,err:=a.d.Reader.Search(r.Context(),p,in);if err!=nil{fail(w,err);return}
+		out,err:=a.d.Reader.Search(r.Context(),p,in)
+		topic,outcome:="","NOT_FOUND";if len(out.Matches)>0{topic=out.Matches[0].TopicCode;outcome="ANSWERED";if out.Matches[0].Fallback{outcome="TRANSLATION_FALLBACK"}}
+		a.observe(r,private,in,topic,outcome,err);if err!=nil{fail(w,err);return}
 		if one{if len(out.Matches)!=1{fail(w,domain.ErrNotFound);return};write(w,200,out.Matches[0]);return}
 		write(w,200,out)
 	}
@@ -124,12 +128,15 @@ func(a api)readRoutes(mux *http.ServeMux,private bool){
 	mux.HandleFunc("POST /resolve",func(w http.ResponseWriter,r *http.Request){
 		p,e:=a.readScope(r,private,"help.search.read");if e!=nil{fail(w,e);return}
 		var in domain.ReadRequest;if e=decode(w,r,&in);e!=nil{fail(w,e);return}
-		out,e:=a.d.Reader.Resolve(r.Context(),p,in);if e!=nil{fail(w,e);return};write(w,200,out)
+		out,e:=a.d.Reader.Resolve(r.Context(),p,in)
+		topic,outcome:="",out.Status;if out.Match!=nil{topic=out.Match.TopicCode;if out.Match.Fallback{outcome="TRANSLATION_FALLBACK"}}
+		a.observe(r,private,in,topic,outcome,e);if e!=nil{fail(w,e);return};write(w,200,out)
 	})
 	if private{mux.HandleFunc("GET /catalog/version",func(w http.ResponseWriter,r *http.Request){if _,e:=a.readScope(r,true,"help.catalog.read");e!=nil{fail(w,e);return};out,e:=a.d.Reader.Search(r.Context(),nil,domain.ReadRequest{Locale:"ru",Limit:1});if e!=nil{fail(w,e);return};write(w,200,map[string]int64{"release_version":out.Release})})}
 }
 func(a api)adminRoutes(mux *http.ServeMux){
 	a.editorialReads(mux)
+	mux.HandleFunc("GET /analytics",a.usageReport)
 	edit:=func(kind string,create,archive bool)http.HandlerFunc{return func(w http.ResponseWriter,r *http.Request){
 		s,e:=a.session(r,true);if e!=nil{fail(w,e);return}
 		var in domain.Edit;if e=decode(w,r,&in);e!=nil{fail(w,e);return}

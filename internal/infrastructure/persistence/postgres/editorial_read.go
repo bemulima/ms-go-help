@@ -104,7 +104,7 @@ func(s Store) PreviewDraft(ctx context.Context,in domain.PreviewRequest)(domain.
  if e=tx.QueryRow(ctx,`SELECT EXISTS(SELECT 1 FROM help_topic t JOIN help_topic_capability c ON c.topic_revision_id=t.draft_revision_id WHERE t.id=$1 AND c.required)`,d.TopicID).Scan(&required);e!=nil{return out,e}
  if required {out.MissingConditions=append(out.MissingConditions,"CAPABILITY")}
  if len(out.MissingConditions)!=0{out.Status="CONDITIONS_UNVERIFIED";return out,tx.Commit(ctx)}
- for _,locale:=range []string{in.Locale,"en","ru"}{for _,tr:=range d.Translations{if tr.Locale==locale{copy:=tr;out.Translation=&copy;out.Fallback=locale!=in.Locale;out.Status="VISIBLE";return out,tx.Commit(ctx)}}}
+ for _,locale:=range domain.LocaleOrder(in.Locale){for _,tr:=range d.Translations{if tr.Locale==locale{copy:=tr;out.Translation=&copy;out.Fallback=locale!=in.Locale;out.Status="VISIBLE";return out,tx.Commit(ctx)}}}
  out.Status="TRANSLATION_MISSING"
  return out,tx.Commit(ctx)
 }
