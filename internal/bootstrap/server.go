@@ -8,6 +8,7 @@ import(
 	"time"
 
 	"github.com/bemulima/ms-go-help/internal/infrastructure/http/authority"
+	"github.com/bemulima/ms-go-help/internal/config"
 	"github.com/bemulima/ms-go-help/internal/infrastructure/persistence/postgres"
 	transport "github.com/bemulima/ms-go-help/internal/transport/http"
 	"github.com/bemulima/ms-go-help/internal/usecase/resolution"
@@ -27,7 +28,7 @@ func Server(ctx context.Context)(*http.Server,func(),error){
 		if e!=nil{closePool();return nil,nil,e};identity=client
 	}
 	teacher,mcp:=os.Getenv("HELP_TEACHER_TOKEN"),os.Getenv("HELP_MCP_TOKEN")
-	if teacher!=""&&!authority.ValidToken(teacher)||mcp!=""&&!authority.ValidToken(mcp)||teacher!=""&&teacher==mcp{closePool();return nil,nil,errors.New("invalid distinct Help service tokens")}
+	if teacher!=""&&!config.ValidServiceToken(teacher)||mcp!=""&&!config.ValidServiceToken(mcp)||teacher!=""&&teacher==mcp{closePool();return nil,nil,errors.New("invalid distinct Help service tokens")}
 	addr:=os.Getenv("HTTP_ADDR");if addr==""{addr=":8080"}
 	h:=transport.NewRouter(transport.Dependencies{Reader:resolution.Service{Store:store},Editor:store,Identity:identity,TeacherToken:teacher,MCPToken:mcp,Ready:func(ctx context.Context)error{_,e:=store.Status(ctx);return e}})
 	return &http.Server{Addr:addr,Handler:h,ReadHeaderTimeout:5*time.Second,ReadTimeout:15*time.Second,WriteTimeout:20*time.Second,IdleTimeout:60*time.Second,MaxHeaderBytes:16<<10},closePool,nil

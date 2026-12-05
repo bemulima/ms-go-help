@@ -13,6 +13,7 @@ import (
 type Metadata struct {
 	ExpectedDraftVersion int64 `json:"expected_draft_version"`
 	IdempotencyKey string `json:"idempotency_key"`
+	SeedProfile string `json:"seed_profile,omitempty"`
 }
 
 type Principal struct { ID string }
@@ -132,7 +133,7 @@ func ValidIntent(s string) bool {
 	return false
 }
 func (m Metadata) Valid() bool {
-	return m.ExpectedDraftVersion>=0&&bounded(m.IdempotencyKey,1,128)&&strings.TrimSpace(m.IdempotencyKey)==m.IdempotencyKey
+	return (m.SeedProfile==""||m.SeedProfile=="prod"||m.SeedProfile=="test")&&m.ExpectedDraftVersion>=0&&bounded(m.IdempotencyKey,1,128)&&strings.TrimSpace(m.IdempotencyKey)==m.IdempotencyKey
 }
 func bounded(s string,min,max int) bool {
 	return utf8.ValidString(s)&&utf8.RuneCountInString(s)<=max&&utf8.RuneCountInString(strings.TrimSpace(s))>=min&&!strings.ContainsRune(s,0)

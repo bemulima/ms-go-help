@@ -12,12 +12,12 @@ import(
 	"time"
 
 	"github.com/bemulima/ms-go-help/internal/domain"
-	"github.com/bemulima/ms-go-help/internal/infrastructure/http/authority"
+	"github.com/bemulima/ms-go-help/internal/config"
 	"github.com/bemulima/ms-go-help/internal/usecase/editorial"
 	"github.com/bemulima/ms-go-help/internal/usecase/resolution"
 )
 
-type Identity interface{ Verify(context.Context,string)(authority.Session,error) }
+type Identity interface{ Verify(context.Context,string)(domain.Session,error) }
 type Dependencies struct {
 	Reader resolution.Service
 	Editor domain.EditorialStore
@@ -45,11 +45,11 @@ func NewRouter(d Dependencies)http.Handler{
 		root.ServeHTTP(w,r)
 	})
 }
-func(a api) session(r *http.Request,required bool)(authority.Session,error){
+func(a api) session(r *http.Request,required bool)(domain.Session,error){
 	values:=r.Header.Values("Authorization")
-	if len(values)==0&&!required{return authority.Session{},nil}
-	if len(values)!=1||!strings.HasPrefix(values[0],"Bearer ")||len(values[0])<=7{return authority.Session{},domain.ErrForbidden}
-	if a.d.Identity==nil{return authority.Session{},domain.ErrUnavailable}
+	if len(values)==0&&!required{return domain.Session{},nil}
+	if len(values)!=1||!strings.HasPrefix(values[0],"Bearer ")||len(values[0])<=7{return domain.Session{},domain.ErrForbidden}
+	if a.d.Identity==nil{return domain.Session{},domain.ErrUnavailable}
 	return a.d.Identity.Verify(r.Context(),strings.TrimPrefix(values[0],"Bearer "))
 }
 func(a api)readScope(r *http.Request,private bool,permission string)(resolution.ScopeProvider,error){
@@ -58,7 +58,7 @@ func(a api)readScope(r *http.Request,private bool,permission string)(resolution.
 		if len(tokens)!=1||len(names)!=1||len(r.Header.Values("Authorization"))!=0||len(r.Header.Values("Cookie"))!=0{return nil,domain.ErrForbidden}
 		var expected string
 		switch names[0]{case "ms-go-teacher-agent":expected=a.d.TeacherToken;case "ms-go-mcp":expected=a.d.MCPToken;default:return nil,domain.ErrForbidden}
-		if !authority.ValidToken(expected)||subtle.ConstantTimeCompare([]byte(expected),[]byte(tokens[0]))!=1{return nil,domain.ErrForbidden}
+		if !config.ValidServiceToken(expected)||subtle.ConstantTimeCompare([]byte(expected),[]byte(tokens[0]))!=1{return nil,domain.ErrForbidden}
 		// Dedicated service credentials give access to public projections only.
 		// A future delegated identity proof is a distinct, typed admission path.
 		return nil,nil

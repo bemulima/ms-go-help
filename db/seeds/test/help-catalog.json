@@ -1,0 +1,59 @@
+{
+  "schema_version": "help.seed.v1",
+  "profile": "test",
+  "categories": [
+    {
+      "code": "auth",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Авторизация",
+          "description": "Тестовый раздел"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "code": "auth.password_reset",
+      "category": "auth",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Восстановление пароля",
+          "description": "Тестовая тема"
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Забыл пароль"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.feature_usage",
+        "help.availability"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "topic": "auth.password_reset",
+      "variant": "general",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Восстановление пароля",
+          "summary": "Тестовая статья",
+          "content": "Тестовый справочный материал. Не публиковать на рабочем стенде.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    }
+  ]
+}

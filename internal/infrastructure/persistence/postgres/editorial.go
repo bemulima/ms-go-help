@@ -6,6 +6,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"errors"
+	"strings"
 
 	"github.com/bemulima/ms-go-help/internal/domain"
 	"github.com/google/uuid"
@@ -48,6 +49,7 @@ func(s Store) command(ctx context.Context,p domain.Principal,m domain.Metadata,o
 	if s.Pool==nil{return out,domain.ErrUnavailable}
 	if !domain.ValidID(p.ID)||!m.Valid(){return out,domain.ErrInvalid}
 	tx,err:=s.Pool.Begin(ctx);if err!=nil{return out,err};defer tx.Rollback(ctx)
+	if m.SeedProfile=="test"{var name string;if err=tx.QueryRow(ctx,"SELECT current_database()").Scan(&name);err!=nil{return out,err};if !strings.HasPrefix(name,"lw_help_test_"){return out,domain.ErrForbidden}}
 	var st domain.CatalogStatus
 	if err=tx.QueryRow(ctx,stateSQL+" FOR UPDATE OF s").Scan(&st.DraftVersion,&st.Release);err!=nil{return out,err}
 	digest:=hash(input)
