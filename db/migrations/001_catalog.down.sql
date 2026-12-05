@@ -1,0 +1,4 @@
+DROP TABLE help_command_receipt,help_usage_daily,help_audit_log,help_catalog_state,help_release_article,help_release_topic,help_release_category,help_catalog_release,help_article_condition,help_article_translation,help_article_revision,help_article,help_topic_capability,help_topic_relation,help_topic_intent,help_topic_alias,help_topic_translation,help_topic_revision,help_topic,help_category_translation,help_category_revision,help_category CASCADE;
+DROP FUNCTION help_sealed_revision();
+DROP FUNCTION help_stable_identity();
+DROP FUNCTION help_no_change();
