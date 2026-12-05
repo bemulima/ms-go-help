@@ -33,7 +33,9 @@ func testPool(t *testing.T) (*pgxpool.Pool,context.Context) {
 	pool,err:=pgxpool.NewWithConfig(ctx,cfg)
 	if err!=nil { t.Fatal(err) }
 	t.Cleanup(pool.Close)
-	if _,err=pool.Exec(ctx,migrations.CatalogUp);err!=nil{t.Fatal(err)}
+	for _,migration:=range []string{migrations.CatalogUp,migrations.SealUp,migrations.SearchUp}{
+		if _,err=pool.Exec(ctx,migration);err!=nil{t.Fatal(err)}
+	}
 	return pool,ctx
 }
 

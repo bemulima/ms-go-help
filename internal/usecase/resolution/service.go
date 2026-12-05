@@ -26,6 +26,7 @@ func (s Service) Resolve(ctx context.Context,p ScopeProvider,in domain.ReadReque
 	if in.Intent==""||in.ArticleID==""&&in.TopicCode==""&&in.Query==""{return domain.Resolution{},domain.ErrInvalid}
 	// Caller-selected small limits cannot hide equally ranked topics.
 	in.Limit=20
+	in.Offset=0
 	r,err:=s.Search(ctx,p,in)
 	if err!=nil{return domain.Resolution{},err}
 	return domain.ResolveResult(r,in.Intent),nil

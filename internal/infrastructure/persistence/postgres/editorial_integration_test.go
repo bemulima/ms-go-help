@@ -4,14 +4,12 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/bemulima/ms-go-help/db/migrations"
 	"github.com/bemulima/ms-go-help/internal/domain"
 	"github.com/google/uuid"
 )
 
 func TestEditPublishReplayAndSnapshot(t *testing.T){
 	pool,ctx:=testPool(t)
-	if _,err:=pool.Exec(ctx,migrations.SealUp);err!=nil{t.Fatal(err)}
 	s:=Store{Pool:pool}
 	p:=domain.Principal{ID:uuid.NewString()}
 	meta:=func(v int64,k string)domain.Metadata{return domain.Metadata{ExpectedDraftVersion:v,IdempotencyKey:k}}
