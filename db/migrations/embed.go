@@ -13,3 +13,9 @@ var SealUp string
 
 //go:embed 002_seal_manifest.down.sql
 var SealDown string
+
+//go:embed 003_search.up.sql
+var SearchUp string
+
+//go:embed 003_search.down.sql
+var SearchDown string

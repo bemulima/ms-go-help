@@ -1,0 +1,1 @@
+DROP INDEX help_article_translation_search_idx,help_topic_translation_search_idx,help_topic_revision_category_idx,help_article_topic_idx;
