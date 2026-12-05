@@ -165,7 +165,7 @@ func contents(v []ContentTranslation)bool{
 	return true
 }
 func role(s string)bool{
-	switch s{case "admin","moderator","teacher","student","user","guest","mentor":return true}
+	switch s{case "admin","moderator","teacher","student","student_pro","user","guest","mentor":return true}
 	return false
 }
 func (e Edit) Permission()string{

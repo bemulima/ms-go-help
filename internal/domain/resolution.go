@@ -45,11 +45,12 @@ type ReadRequest struct {
 	Locale string `json:"locale"`
 	Limit int `json:"limit,omitempty"`
 	ExpectedRelease int64 `json:"expected_release,omitempty"`
+	Offset int `json:"offset,omitempty"`
 }
 func (r ReadRequest) Normalized()(ReadRequest,error){
 	r.Query=strings.TrimSpace(r.Query)
 	if r.Limit==0{r.Limit=10}
-	if !ValidLocale(r.Locale)||r.ExpectedRelease<0||r.Limit<1||r.Limit>20||!bounded(r.Query,0,256)||
+	if !ValidLocale(r.Locale)||r.ExpectedRelease<0||r.Offset<0||r.Offset>10000||r.Offset>0&&r.ExpectedRelease==0||r.Limit<1||r.Limit>20||!bounded(r.Query,0,256)||
 		r.ArticleID!=""&&!ValidID(r.ArticleID)||r.TopicCode!=""&&!ValidCode(r.TopicCode)||r.CategoryCode!=""&&!ValidCode(r.CategoryCode)||r.Intent!=""&&!ValidIntent(r.Intent){
 		return ReadRequest{},ErrInvalid
 	}

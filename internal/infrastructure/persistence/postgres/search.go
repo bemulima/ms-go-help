@@ -9,7 +9,7 @@ import (
 
 // Authorization precedes ranking, pagination and metadata projection. No
 // restricted article or topic can be inferred from result counts or aliases.
-const searchSQL=`
+const allowedSQL=`
 WITH RECURSIVE visible_category AS (
  SELECT c.id,c.code,ARRAY[c.id] AS ancestry,ARRAY[c.code] AS codes
  FROM help_catalog_state s JOIN help_release_category rc ON rc.release_id=s.active_release_id
@@ -58,10 +58,12 @@ allowed AS (
  AND NOT EXISTS(SELECT 1 FROM help_article_condition c WHERE c.revision_id=ar.id AND NOT ((c.condition_type||':'||(c.condition_value #>> '{}'))=ANY($11::text[])))
  AND NOT EXISTS(SELECT 1 FROM help_topic_capability c WHERE c.topic_revision_id=tp.id AND c.required AND (c.actor_type<>$2 OR NOT (('CAPABILITY:'||c.capability_code)=ANY($11::text[]))))
 )
+`
+const searchSQL=allowedSQL+`
 SELECT id::text,revision_id::text,version,release,topic_code,variant_code,locale,title,summary,content,content_format,steps,links,category_code,score
 FROM allowed WHERE score>0
 ORDER BY score DESC,topic_code, (actor_type<>'') DESC,(visibility='RESTRICTED') DESC,priority DESC,variant_code,id
-LIMIT $12
+LIMIT $12 OFFSET $13
 `
 
 func(s Store) SearchPublished(ctx context.Context,scope domain.AccessScope,in domain.ReadRequest)(domain.SearchResult,error){
@@ -76,7 +78,7 @@ func(s Store) SearchPublished(ctx context.Context,scope domain.AccessScope,in do
 	if err=tx.QueryRow(ctx,stateSQL).Scan(&st.DraftVersion,&st.Release);err!=nil{return domain.SearchResult{},err}
 	out.Release=st.Release
 	if in.ExpectedRelease>0&&in.ExpectedRelease!=st.Release{return domain.SearchResult{},domain.ErrConflict}
-	rows,err:=tx.Query(ctx,searchSQL,scope.Subject!="",scope.ActorType,array(scope.Roles),in.TopicCode,in.ArticleID,domain.LocaleOrder(in.Locale),in.Query,domain.NormalizeAlias(in.Query),in.CategoryCode,in.Intent,scope.ConditionKeys(),in.Limit+1)
+	rows,err:=tx.Query(ctx,searchSQL,scope.Subject!="",scope.ActorType,array(scope.Roles),in.TopicCode,in.ArticleID,domain.LocaleOrder(in.Locale),in.Query,domain.NormalizeAlias(in.Query),in.CategoryCode,in.Intent,scope.ConditionKeys(),in.Limit+1,in.Offset)
 	if err!=nil{return domain.SearchResult{},err}
 	for rows.Next(){
 		m:=domain.Match{Article:domain.Article{RequestedLocale:in.Locale}}
