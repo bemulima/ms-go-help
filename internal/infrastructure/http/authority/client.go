@@ -49,15 +49,18 @@ func (c *Client) Verify(ctx context.Context, bearer string) (domain.Session, err
 	var v struct {
 		UserID string `json:"user_id"`
 		Claims struct {
-			Subject string `json:"sub"`
-			Type    string `json:"typ"`
-			Session string `json:"sid"`
+			Subject string          `json:"sub"`
+			Type    json.RawMessage `json:"typ"`
+			Session string          `json:"sid"`
 		} `json:"claims"`
 	}
 	if err = c.do(req, &v); err != nil {
 		return domain.Session{}, err
 	}
-	if !domain.ValidID(v.UserID) || v.Claims.Subject != v.UserID || v.Claims.Type != "access" || v.Claims.Session == "" {
+	// Auth's verify response exposes the verified subject as user_id. Its
+	// frontend access JWT has a live-session sid and no typ claim.
+	if !domain.ValidID(v.UserID) || (v.Claims.Subject != "" && v.Claims.Subject != v.UserID) ||
+		len(v.Claims.Type) != 0 || !domain.ValidID(v.Claims.Session) {
 		return domain.Session{}, domain.ErrForbidden
 	}
 	req, err = http.NewRequestWithContext(ctx, "GET", c.rbacOrigin+"/private/help/v1/principals/"+v.UserID+"/access", nil)
