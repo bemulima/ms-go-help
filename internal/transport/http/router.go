@@ -129,6 +129,7 @@ func(a api)readRoutes(mux *http.ServeMux,private bool){
 	if private{mux.HandleFunc("GET /catalog/version",func(w http.ResponseWriter,r *http.Request){if _,e:=a.readScope(r,true,"help.catalog.read");e!=nil{fail(w,e);return};out,e:=a.d.Reader.Search(r.Context(),nil,domain.ReadRequest{Locale:"ru",Limit:1});if e!=nil{fail(w,e);return};write(w,200,map[string]int64{"release_version":out.Release})})}
 }
 func(a api)adminRoutes(mux *http.ServeMux){
+	a.editorialReads(mux)
 	edit:=func(kind string,create,archive bool)http.HandlerFunc{return func(w http.ResponseWriter,r *http.Request){
 		s,e:=a.session(r,true);if e!=nil{fail(w,e);return}
 		var in domain.Edit;if e=decode(w,r,&in);e!=nil{fail(w,e);return}

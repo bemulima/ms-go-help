@@ -49,7 +49,7 @@ func decodeFile(path string,v any)error{
 func write(out io.Writer,v any)error{
 	e:=json.NewEncoder(out);e.SetIndent("","  ");return e.Encode(v)
 }
-const usage="ms-go-help-cli category|topic|article list|get|create|update|archive; catalog tree|status|validate|publish; release rollback; search; resolve; locale list; seed validate|apply; health; version"
+const usage="ms-go-help-cli category|topic|article list|get|create|update|archive; catalog tree|status|validate|publish; release list|rollback; draft list|get|preview; audit list; search; resolve; locale list; seed validate|apply; health; version"
 func Run(ctx context.Context,args []string,out,errOut io.Writer,getenv func(string)string)error{
 	if len(args)==0||args[0]=="--help"||args[0]=="help"{_,err:=fmt.Fprintln(out,usage);return err}
 	group:=args[0];action:="";rest:=args[1:]
@@ -58,6 +58,9 @@ func Run(ctx context.Context,args []string,out,errOut io.Writer,getenv func(stri
 	if group=="version"{return write(out,map[string]string{"version":"help-cli.v1"})}
 	fs:=flag.NewFlagSet(group+" "+action,flag.ContinueOnError);fs.SetOutput(errOut)
 	locale:=fs.String("locale","ru","catalog language")
+	kind:=fs.String("kind","article","draft entity kind")
+	role:=fs.String("role","guest","preview role")
+	actor:=fs.String("actor","","preview actor type")
 	code:=fs.String("code","","category/topic code")
 	id:=fs.String("id","","article/entity UUID")
 	category:=fs.String("category","","category filter")
@@ -121,6 +124,13 @@ func Run(ctx context.Context,args []string,out,errOut io.Writer,getenv func(stri
 	case "search ":path="/api/v1/search";if *query==""{return domain.ErrInvalid}
 	case "resolve ":method="POST";path="/api/v1/resolve";body=domain.ReadRequest{Query:*query,TopicCode:*topic,Intent:*intent,Locale:*locale,Limit:*limit}
 	case "locale list":path="/api/v1/locales"
+	case "draft list","draft get":
+		if *kind!="category"&&*kind!="topic"&&*kind!="article"{return domain.ErrInvalid};admin=true;path="/admin/v1/"+plural(*kind)
+		if action=="get"{if !domain.ValidID(*id){return domain.ErrInvalid};path+="/"+*id;if *version>0{path+="/revisions/"+strconv.FormatInt(*version,10)}}
+	case "draft preview":
+		admin=true;method="POST";path="/admin/v1/catalog/preview";body=domain.PreviewRequest{ArticleID:*id,ExpectedDraftVersion:*expectedDraft,Locale:*locale,Role:*role,ActorType:*actor}
+	case "release list":admin=true;path="/admin/v1/releases"
+	case "audit list":admin=true;path="/admin/v1/audit"
 	case "catalog status":path="/admin/v1/catalog/status";admin=true
 	case "catalog validate":path="/admin/v1/catalog/validate";admin=true;method="POST"
 	case "catalog publish","release rollback":
@@ -131,7 +141,7 @@ func Run(ctx context.Context,args []string,out,errOut io.Writer,getenv func(stri
 	case "health ":path="/readyz"
 	default:return errors.New(usage)
 	}
-	if strings.HasPrefix(path,"/api/v1/")&&method=="GET"{path+="?"+q.Encode()}
+	if method=="GET"&&(strings.HasPrefix(path,"/api/v1/")||strings.HasPrefix(path,"/admin/v1/")){path+="?"+q.Encode()}
 	r,err:=c.Call(ctx,method,path,body,admin);if err!=nil{return err};return write(out,r)
 }
 func client(getenv func(string)string,timeout time.Duration)(Client,error){
