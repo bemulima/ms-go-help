@@ -7,7 +7,10 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
-type Store struct{ Pool *pgxpool.Pool }
+type Store struct {
+	Pool *pgxpool.Pool
+	Registry domain.ActorRegistryReader
+}
 
 func (s Store) GetPublicArticle(ctx context.Context, id, locale string) (domain.Article, error) {
 	if !domain.ValidID(id) {

@@ -2,6 +2,7 @@ package postgres
 
 import (
 	"errors"
+	"context"
 	"testing"
 
 	"github.com/bemulima/ms-go-help/internal/domain"
@@ -10,7 +11,7 @@ import (
 
 func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 	pool, ctx := testPool(t)
-	store := Store{Pool: pool}
+	store := Store{Pool: pool, Registry:cap77RegistryFixture{}}
 	principal := domain.Principal{ID: uuid.NewString()}
 	var version int64
 	edit := func(e domain.Edit) domain.Receipt {
@@ -81,4 +82,10 @@ func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 	if err != nil || len(got.Items) != 0 {
 		t.Fatalf("wrong actor: %+v %v", got, err)
 	}
+}
+
+type cap77RegistryFixture struct{}
+func (cap77RegistryFixture) ReadActorRegistry(context.Context) (domain.ActorRegistry,error) {
+	return domain.ActorRegistry{RegistryVersion:"teacher.capabilities.v2",ActorType:"teacher",PolicyRelease:1,
+		Entries:[]domain.RegistryEntry{{Code:"learning_path.create",Owner:"LearningPlanner",Mode:"CONFIRM",Configured:true}}},nil
 }
