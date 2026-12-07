@@ -11,3 +11,8 @@ without conditions qualify. No article contents or authorization facts are
 returned by this projection. Ordinary Help article ACLs are unchanged.
 The actor runtime must intersect all claims with its own configured registry.
 No new migration; use existing draft/publish/CAS/audit and rollback.
+
+A technical actor/code binding must be unique across active capability topics.
+Draft validation, publication and rollback reject conflicting mappings atomically.
+Multiple distinct bindings within one topic remain supported. Historical reads
+are unchanged; Teacher defensively deduplicates any older projections.

@@ -1,8 +1,8 @@
 package postgres
 
 import (
-	"errors"
 	"context"
+	"errors"
 	"testing"
 
 	"github.com/bemulima/ms-go-help/internal/domain"
@@ -11,7 +11,7 @@ import (
 
 func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 	pool, ctx := testPool(t)
-	store := Store{Pool: pool, Registry:cap77RegistryFixture{}}
+	store := Store{Pool: pool, Registry: cap77RegistryFixture{}}
 	principal := domain.Principal{ID: uuid.NewString()}
 	var version int64
 	edit := func(e domain.Edit) domain.Receipt {
@@ -77,6 +77,26 @@ func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 	rollback := publish(second.Release, first.Release)
 	req.ExpectedRelease = rollback.Release
 	project("Learning path", 1)
+	// Both topics are independently valid, but their actor/code binding
+	// cannot be published twice. Editing must not alter the current release.
+	duplicate := topic
+	duplicate.ID, duplicate.ExpectedRevision = "", 0
+	duplicate.Code = "actor.capabilities.duplicate_path"
+	duplicate.Translations = names("Duplicate path")
+	dup := edit(domain.Edit{Topic: &duplicate})
+	edit(domain.Edit{Article: &domain.ArticleDraft{TopicID: dup.ID, Variant: "default",
+		Visibility: "PUBLIC", Status: "ACTIVE", Translations: []domain.ContentTranslation{
+			{Locale: "ru", Title: "Path", Content: "Description", Format: "plain"}}}})
+	if _, err := store.ValidateDraft(ctx); !errors.Is(err, domain.ErrInvalid) {
+		t.Fatalf("duplicate capability validation: %v", err)
+	}
+	if _, err := store.PublishCatalog(ctx, principal, domain.Publish{
+		Metadata: domain.Metadata{ExpectedDraftVersion: version, IdempotencyKey: uuid.NewString()},
+		ExpectedRelease: rollback.Release,
+	}); !errors.Is(err, domain.ErrInvalid) {
+		t.Fatalf("duplicate capability publication: %v", err)
+	}
+	project("Learning path", 1)
 	req.ActorType = "mentor"
 	got, err := store.ProjectCapabilities(ctx, req)
 	if err != nil || len(got.Items) != 0 {
@@ -85,7 +105,8 @@ func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 }
 
 type cap77RegistryFixture struct{}
-func (cap77RegistryFixture) ReadActorRegistry(context.Context) (domain.ActorRegistry,error) {
-	return domain.ActorRegistry{RegistryVersion:"teacher.capabilities.v2",ActorType:"teacher",PolicyRelease:1,
-		Entries:[]domain.RegistryEntry{{Code:"learning_path.create",Owner:"LearningPlanner",Mode:"CONFIRM",Configured:true}}},nil
+
+func (cap77RegistryFixture) ReadActorRegistry(context.Context) (domain.ActorRegistry, error) {
+	return domain.ActorRegistry{RegistryVersion: "teacher.capabilities.v2", ActorType: "teacher", PolicyRelease: 1,
+		Entries: []domain.RegistryEntry{{Code: "learning_path.create", Owner: "LearningPlanner", Mode: "CONFIRM", Configured: true}}}, nil
 }
