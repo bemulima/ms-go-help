@@ -402,7 +402,7 @@ func applySeed(ctx context.Context, c Client, s domain.Seed, start int64, out io
 		cats[v.Code] = r.ID
 	}
 	for _, v := range s.Topics {
-		r, err := call("topic", domain.Edit{Topic: &domain.TopicDraft{Code: v.Code, CategoryID: cats[v.Category], Status: "ACTIVE", Visibility: v.Visibility, Translations: v.Translations, Aliases: v.Aliases, Intents: v.Intents}})
+		r, err := call("topic", domain.Edit{Topic: &domain.TopicDraft{Code: v.Code, CategoryID: cats[v.Category], Status: "ACTIVE", Visibility: v.Visibility, Translations: v.Translations, Aliases: v.Aliases, Intents: v.Intents, SortOrder: v.SortOrder, Capabilities: v.Capabilities}})
 		if err != nil {
 			return err
 		}

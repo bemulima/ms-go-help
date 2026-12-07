@@ -21,6 +21,8 @@ type SeedTopic struct {
 	Translations []NameTranslation `json:"translations"`
 	Aliases      []Alias           `json:"aliases"`
 	Intents      []string          `json:"intents"`
+	SortOrder    int               `json:"sort_order,omitempty"`
+	Capabilities []Capability      `json:"capabilities,omitempty"`
 }
 type SeedArticle struct {
 	Topic         string               `json:"topic"`
@@ -56,7 +58,7 @@ func (s Seed) Validate() error {
 		if !cats[t.Category] || topics[t.Code] {
 			return ErrInvalid
 		}
-		d := TopicDraft{Code: t.Code, CategoryID: dummy, Visibility: t.Visibility, Status: "ACTIVE", Translations: t.Translations, Aliases: t.Aliases, Intents: t.Intents}
+		d := TopicDraft{Code: t.Code, CategoryID: dummy, Visibility: t.Visibility, Status: "ACTIVE", Translations: t.Translations, Aliases: t.Aliases, Intents: t.Intents, SortOrder: t.SortOrder, Capabilities: t.Capabilities}
 		if err := (Edit{Metadata: m, Topic: &d}).Validate(); err != nil {
 			return err
 		}
