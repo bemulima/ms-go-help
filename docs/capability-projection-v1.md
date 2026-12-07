@@ -1,0 +1,13 @@
+# CAP-77 public descriptive capability projection
+
+Private GET /internal/help/v1/capabilities?actor_type=teacher&locale=ru&expected_release=1
+uses the existing exact service credentials (no user bearer or role assertion).
+The response schema help.capabilities.v1 binds one published release, actor,
+requested locale, at most 20 sorted topic items, revision references, localized
+title/description and actor-code bindings. A stale release returns 409. A
+truncated response is not a full list. Only active public topics in the
+actor.capabilities.* namespace, active category ancestry and a public article
+without conditions qualify. No article contents or authorization facts are
+returned by this projection. Ordinary Help article ACLs are unchanged.
+The actor runtime must intersect all claims with its own configured registry.
+No new migration; use existing draft/publish/CAS/audit and rollback.

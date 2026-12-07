@@ -321,6 +321,7 @@ func (a api) readRoutes(mux *http.ServeMux, private bool) {
 		write(w, 200, out)
 	})
 	if private {
+		mux.HandleFunc("GET /capabilities", a.capabilities)
 		mux.HandleFunc("GET /catalog/version", func(w http.ResponseWriter, r *http.Request) {
 			if _, e := a.readScope(r, true, "help.catalog.read"); e != nil {
 				fail(w, e)

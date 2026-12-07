@@ -1,0 +1,84 @@
+package postgres
+
+import (
+	"errors"
+	"testing"
+
+	"github.com/bemulima/ms-go-help/internal/domain"
+	"github.com/google/uuid"
+)
+
+func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
+	pool, ctx := testPool(t)
+	store := Store{Pool: pool}
+	principal := domain.Principal{ID: uuid.NewString()}
+	var version int64
+	edit := func(e domain.Edit) domain.Receipt {
+		t.Helper()
+		e.Metadata = domain.Metadata{ExpectedDraftVersion: version, IdempotencyKey: uuid.NewString()}
+		r, err := store.ApplyEdit(ctx, principal, e)
+		if err != nil {
+			t.Fatal(err)
+		}
+		version = r.DraftVersion
+		return r
+	}
+	publish := func(expected, rollback int64) domain.Receipt {
+		t.Helper()
+		r, err := store.PublishCatalog(ctx, principal, domain.Publish{Metadata: domain.Metadata{
+			ExpectedDraftVersion: version, IdempotencyKey: uuid.NewString()},
+			ExpectedRelease: expected, RollbackVersion: rollback})
+		if err != nil {
+			t.Fatal(err)
+		}
+		return r
+	}
+	names := func(title string) []domain.NameTranslation {
+		out := []domain.NameTranslation{}
+		for _, locale := range domain.Locales() {
+			out = append(out, domain.NameTranslation{Locale: locale, Title: title})
+		}
+		return out
+	}
+	c := edit(domain.Edit{Category: &domain.CategoryDraft{Code: "actor_capabilities", Status: "ACTIVE", Translations: names("Capabilities")}})
+	topic := domain.TopicDraft{Code: "actor.capabilities.learning_path", CategoryID: c.ID,
+		Status: "ACTIVE", Visibility: "PUBLIC", Translations: names("Learning path"),
+		Capabilities: []domain.Capability{{ActorType: "teacher", Code: "learning_path.create", Required: true}}}
+	r := edit(domain.Edit{Topic: &topic})
+	topic.ID, topic.ExpectedRevision = r.ID, r.Revision
+	edit(domain.Edit{Article: &domain.ArticleDraft{TopicID: topic.ID, Variant: "default",
+		Visibility: "PUBLIC", Status: "ACTIVE", Translations: []domain.ContentTranslation{
+			{Locale: "ru", Title: "Path", Content: "Description", Format: "plain"}}}})
+	first := publish(0, 0)
+	req := domain.CapabilityLookup{ActorType: "teacher", Locale: "ky", ExpectedRelease: first.Release}
+	project := func(title string, rev int64) {
+		t.Helper()
+		got, err := store.ProjectCapabilities(ctx, req)
+		if err != nil || !got.ValidFor(req) || len(got.Items) != 1 ||
+			got.Items[0].Title != title || got.Items[0].Revision != rev || got.Items[0].Fallback {
+			t.Fatalf("projection: %+v, %v", got, err)
+		}
+	}
+	project("Learning path", 1)
+	guest, err := store.SearchPublished(ctx, domain.AccessScope{}, domain.ReadRequest{Locale: "ru", TopicCode: topic.Code})
+	if err != nil || len(guest.Matches) != 0 {
+		t.Fatal("ordinary required-capability ACL was bypassed")
+	}
+	topic.Translations = names("New plan")
+	edit(domain.Edit{Topic: &topic})
+	project("Learning path", 1)
+	second := publish(first.Release, 0)
+	if _, err = store.ProjectCapabilities(ctx, req); !errors.Is(err, domain.ErrConflict) {
+		t.Fatalf("stale release: %v", err)
+	}
+	req.ExpectedRelease = second.Release
+	project("New plan", 2)
+	rollback := publish(second.Release, first.Release)
+	req.ExpectedRelease = rollback.Release
+	project("Learning path", 1)
+	req.ActorType = "mentor"
+	got, err := store.ProjectCapabilities(ctx, req)
+	if err != nil || len(got.Items) != 0 {
+		t.Fatalf("wrong actor: %+v %v", got, err)
+	}
+}
