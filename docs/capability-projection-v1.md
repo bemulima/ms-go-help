@@ -16,3 +16,16 @@ A technical actor/code binding must be unique across active capability topics.
 Draft validation, publication and rollback reject conflicting mappings atomically.
 Multiple distinct bindings within one topic remain supported. Historical reads
 are unchanged; Teacher defensively deduplicates any older projections.
+
+## Saved draft preview
+
+Authenticated admin POST /admin/v1/catalog/capability-preview requires
+help.catalog.preview, expected_draft_version and locale only. Help reads the
+same capability projection from saved draft revisions in one repeatable-read
+transaction; validates the draft and registry bindings, rejects stale/truncated
+input, and calls the exact private Teacher POST /internal/capabilities/v1/preview
+using its existing dedicated registry credential. Preview returns simulated
+body, draft version, locale and actual registry/policy pins. It does not publish,
+modify learner state, or forward any role or subject to Teacher. No public or
+MCP exposure of unpublished content. A subsequent publication with unchanged
+registry and draft metadata renders the same body in chat.

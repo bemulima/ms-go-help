@@ -66,7 +66,18 @@ func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 		t.Fatal("ordinary required-capability ACL was bypassed")
 	}
 	topic.Translations = names("New plan")
+	topic.Translations[0].Description = "Saved draft description"
+	topic.SortOrder = 20
 	edit(domain.Edit{Topic: &topic})
+	project("Learning path", 1)
+	draft, err := store.ProjectCapabilityDraft(ctx, domain.CapabilityPreviewRequest{ExpectedDraftVersion: version, Locale: "ru"})
+	if err != nil || !draft.Valid() || len(draft.Items) != 1 || draft.Items[0].Title != "New plan" ||
+		draft.Items[0].SortOrder != 20 || draft.Items[0].Description != "Saved draft description" {
+		t.Fatalf("draft preview projection: %+v %v", draft, err)
+	}
+	if _, err := store.ProjectCapabilityDraft(ctx, domain.CapabilityPreviewRequest{ExpectedDraftVersion: version - 1, Locale: "ru"}); !errors.Is(err, domain.ErrConflict) {
+		t.Fatalf("stale draft: %v", err)
+	}
 	project("Learning path", 1)
 	second := publish(first.Release, 0)
 	if _, err = store.ProjectCapabilities(ctx, req); !errors.Is(err, domain.ErrConflict) {

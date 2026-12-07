@@ -340,6 +340,7 @@ func (a api) readRoutes(mux *http.ServeMux, private bool) {
 func (a api) adminRoutes(mux *http.ServeMux) {
 	a.editorialReads(mux)
 	mux.HandleFunc("GET /capability-registry", a.actorRegistry)
+	mux.HandleFunc("POST /catalog/capability-preview", a.capabilityPreview)
 	mux.HandleFunc("GET /analytics", a.usageReport)
 	edit := func(kind string, create, archive bool) http.HandlerFunc {
 		return func(w http.ResponseWriter, r *http.Request) {
