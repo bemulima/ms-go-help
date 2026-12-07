@@ -35,13 +35,16 @@ func Server(ctx context.Context) (*http.Server, func(), error) {
 	if registryOrigin != "" || registryToken != "" {
 		if registryToken == os.Getenv("HELP_TEACHER_TOKEN") || registryToken == os.Getenv("HELP_MCP_TOKEN") || registryToken == os.Getenv("RBAC_HELP_ACCESS_TOKEN") {
 			closePool()
-			return nil,nil,errors.New("Teacher registry token must be distinct")
+			return nil, nil, errors.New("Teacher registry token must be distinct")
 		}
 		client, e := authority.NewActorRegistry(registryOrigin, registryToken)
-		if e != nil { closePool(); return nil,nil,e }
+		if e != nil {
+			closePool()
+			return nil, nil, e
+		}
 		registry = client
 	}
-	store := postgres.Store{Pool: pool, Registry:registry}
+	store := postgres.Store{Pool: pool, Registry: registry}
 	var identity transport.Identity
 	flag := os.Getenv("HELP_AUTH_ENABLED")
 	if flag != "" && flag != "false" && flag != "true" {
@@ -65,6 +68,6 @@ func Server(ctx context.Context) (*http.Server, func(), error) {
 	if addr == "" {
 		addr = ":8080"
 	}
-	h := transport.NewRouter(transport.Dependencies{Reader: resolution.Service{Store: store}, Editor: store, Registry:registry, Usage: store, Analytics: store, Identity: identity, TeacherToken: teacher, MCPToken: mcp, Ready: func(ctx context.Context) error { _, e := store.Status(ctx); return e }})
+	h := transport.NewRouter(transport.Dependencies{Reader: resolution.Service{Store: store}, Editor: store, Registry: registry, Usage: store, Analytics: store, Identity: identity, TeacherToken: teacher, MCPToken: mcp, Ready: func(ctx context.Context) error { _, e := store.Status(ctx); return e }})
 	return &http.Server{Addr: addr, Handler: h, ReadHeaderTimeout: 5 * time.Second, ReadTimeout: 15 * time.Second, WriteTimeout: 20 * time.Second, IdleTimeout: 60 * time.Second, MaxHeaderBytes: 16 << 10}, closePool, nil
 }

@@ -91,7 +91,7 @@ func TestCAP77PublishedCapabilityProjectionAndRollback(t *testing.T) {
 		t.Fatalf("duplicate capability validation: %v", err)
 	}
 	if _, err := store.PublishCatalog(ctx, principal, domain.Publish{
-		Metadata: domain.Metadata{ExpectedDraftVersion: version, IdempotencyKey: uuid.NewString()},
+		Metadata:        domain.Metadata{ExpectedDraftVersion: version, IdempotencyKey: uuid.NewString()},
 		ExpectedRelease: rollback.Release,
 	}); !errors.Is(err, domain.ErrInvalid) {
 		t.Fatalf("duplicate capability publication: %v", err)

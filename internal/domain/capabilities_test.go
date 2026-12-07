@@ -11,9 +11,9 @@ func TestCAP77CapabilityTopicEditorialValidation(t *testing.T) {
 		Status: "ACTIVE", Visibility: "PUBLIC", Translations: translations,
 		Capabilities: []Capability{{ActorType: "teacher", Code: "learning_path.create", Required: true}}}
 	for _, tc := range []struct {
-		name string
+		name   string
 		mutate func(*TopicDraft)
-		ok bool
+		ok     bool
 	}{
 		{"valid", func(*TopicDraft) {}, true},
 		{"missing mapping", func(d *TopicDraft) { d.Capabilities = nil }, false},
@@ -21,7 +21,11 @@ func TestCAP77CapabilityTopicEditorialValidation(t *testing.T) {
 		{"duplicate mapping", func(d *TopicDraft) { d.Capabilities = append(d.Capabilities, d.Capabilities[0]) }, false},
 		{"invalid code", func(d *TopicDraft) { d.Capabilities = []Capability{{ActorType: "teacher", Code: "bad code"}} }, false},
 		{"restricted", func(d *TopicDraft) { d.Visibility = "RESTRICTED" }, false},
-		{"legacy topic", func(d *TopicDraft) { d.Code = "course.creation"; d.Capabilities = nil; d.Translations = d.Translations[:1] }, true},
+		{"legacy topic", func(d *TopicDraft) {
+			d.Code = "course.creation"
+			d.Capabilities = nil
+			d.Translations = d.Translations[:1]
+		}, true},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			d := base

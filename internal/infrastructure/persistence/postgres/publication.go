@@ -74,7 +74,9 @@ func (s Store) PublishCatalog(ctx context.Context, p domain.Principal, in domain
 				return out, err
 			}
 		}
-		if err := s.validateRegistryForRelease(ctx,tx,in.RollbackVersion);err!=nil {return out,err}
+		if err := s.validateRegistryForRelease(ctx, tx, in.RollbackVersion); err != nil {
+			return out, err
+		}
 		// Hash the exact ordered typed manifest, not mutable draft contents.
 		var manifest string
 		var err error

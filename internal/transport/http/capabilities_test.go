@@ -29,7 +29,7 @@ func TestCAP77PrivateCapabilityProjectionAdmission(t *testing.T) {
 	path := "/internal/help/v1/capabilities?actor_type=teacher&locale=ru&expected_release=1"
 	for _, tc := range []struct {
 		path, token, bearer string
-		want int
+		want                int
 	}{
 		{path, "", "", 403},
 		{path, token, "Bearer forged", 403},

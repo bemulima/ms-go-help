@@ -8,7 +8,7 @@ import (
 )
 
 type Store struct {
-	Pool *pgxpool.Pool
+	Pool     *pgxpool.Pool
 	Registry domain.ActorRegistryReader
 }
 

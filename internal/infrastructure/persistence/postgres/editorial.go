@@ -40,7 +40,9 @@ func (s Store) ValidateDraft(ctx context.Context) (domain.CatalogStatus, error) 
 	if err = validateDraft(ctx, tx); err != nil {
 		return st, err
 	}
-	if err = s.validateRegistryForRelease(ctx,tx,0);err!=nil { return st,err }
+	if err = s.validateRegistryForRelease(ctx, tx, 0); err != nil {
+		return st, err
+	}
 	return st, tx.Commit(ctx)
 }
 func jsonBytes(v any) []byte { b, _ := json.Marshal(v); return b }
@@ -146,7 +148,9 @@ func (s Store) ApplyEdit(ctx context.Context, p domain.Principal, e domain.Edit)
 			out, err = editCategory(ctx, tx, p.ID, *e.Category)
 		case e.Topic != nil:
 			if domain.IsCapabilityTopic(e.Topic.Code) && e.Topic.Status == "ACTIVE" {
-				if err = domain.ValidateRegistryBindings(ctx,s.Registry,e.Topic.Capabilities);err!=nil {return out,err}
+				if err = domain.ValidateRegistryBindings(ctx, s.Registry, e.Topic.Capabilities); err != nil {
+					return out, err
+				}
 			}
 			out, err = editTopic(ctx, tx, p.ID, *e.Topic)
 		case e.Article != nil:
