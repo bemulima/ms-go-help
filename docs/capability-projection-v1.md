@@ -29,3 +29,20 @@ body, draft version, locale and actual registry/policy pins. It does not publish
 modify learner state, or forward any role or subject to Teacher. No public or
 MCP exposure of unpublished content. A subsequent publication with unchanged
 registry and draft metadata renders the same body in chat.
+
+## CLI (same owner authorization)
+
+`HELP_API_ORIGIN` points to the Help owner HTTP origin; supply the actual
+session credential through `HELP_ACCESS_TOKEN` (never argv). Use:
+
+```sh
+go run ./cmd/ms-go-help-cli capability registry
+go run ./cmd/ms-go-help-cli capability preview --expected-draft-version 42 --locale ky
+```
+
+Both operations require the same backend `help.catalog.preview` permission as
+the Admin UI. Preview uses the saved draft CAS pin and the real Teacher
+renderer; it is not publication or a simulated permission grant. No role or
+actor override is admitted for capability preview. Existing generic topic
+create/update/archive commands retain the owner-side capability, translation,
+alias and topic permission checks. Source tests are NOT_RUN until local review.
