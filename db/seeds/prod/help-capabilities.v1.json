@@ -1,0 +1,1744 @@
+{
+  "schema_version": "help.seed.v1",
+  "profile": "prod",
+  "categories": [
+    {
+      "code": "actor_capabilities",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Возможности ИИ-учителя",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "AI teacher capabilities",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "ЖИ мұғалімінің мүмкіндіктері",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "ЖИ мугалиминин мүмкүнчүлүктөрү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "AI o‘qituvchisi imkoniyatlari",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Имкониятҳои омӯзгори ЗС",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Emeli aň mugallymynyň mümkinçilikleri",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "code": "actor.capabilities.orientation",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 10,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать выбрать направление в программировании",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Help choose a programming direction",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Бағдарламалау бағытын таңдауға көмектесу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Программалоо багытын тандоого жардам берүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Dasturlash yo‘nalishini tanlashga yordam berish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Барои интихоби самти барномасозӣ ёрӣ додан",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Programmirleme ugruny saýlamaga kömek etmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Помогать выбрать направление в программировании"
+        },
+        {
+          "locale": "en",
+          "value": "Help choose a programming direction"
+        },
+        {
+          "locale": "kk",
+          "value": "Бағдарламалау бағытын таңдауға көмектесу"
+        },
+        {
+          "locale": "ky",
+          "value": "Программалоо багытын тандоого жардам берүү"
+        },
+        {
+          "locale": "uz",
+          "value": "Dasturlash yo‘nalishini tanlashga yordam berish"
+        },
+        {
+          "locale": "tg",
+          "value": "Барои интихоби самти барномасозӣ ёрӣ додан"
+        },
+        {
+          "locale": "tk",
+          "value": "Programmirleme ugruny saýlamaga kömek etmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "student.interest.discover",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.goals",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 20,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать определить и создать учебную цель",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Help define and create a learning goal",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу мақсатын анықтауға және құруға көмектесу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу максатын аныктоого жана түзүүгө жардам берүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv maqsadini aniqlash va yaratishga yordam berish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Барои муайян ва эҷод кардани ҳадафи омӯзиш ёрӣ додан",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw maksadyny kesgitlemäge we döretmäge kömek etmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Помогать определить и создать учебную цель"
+        },
+        {
+          "locale": "en",
+          "value": "Help define and create a learning goal"
+        },
+        {
+          "locale": "kk",
+          "value": "Оқу мақсатын анықтауға және құруға көмектесу"
+        },
+        {
+          "locale": "ky",
+          "value": "Окуу максатын аныктоого жана түзүүгө жардам берүү"
+        },
+        {
+          "locale": "uz",
+          "value": "O‘quv maqsadini aniqlash va yaratishga yordam berish"
+        },
+        {
+          "locale": "tg",
+          "value": "Барои муайян ва эҷод кардани ҳадафи омӯзиш ёрӣ додан"
+        },
+        {
+          "locale": "tk",
+          "value": "Okuw maksadyny kesgitlemäge we döretmäge kömek etmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "student.goal.create",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.learning_path",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 30,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать построить учебный путь после подтверждения цели",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Help build a learning path after goal confirmation",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Мақсат расталғаннан кейін оқу жолын құруға көмектесу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Максат ырасталгандан кийин окуу жолун түзүүгө жардам берүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Maqsad tasdiqlangach, o‘quv yo‘lini tuzishga yordam berish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Пас аз тасдиқи ҳадаф дар сохтани роҳи омӯзиш ёрӣ додан",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Maksat tassyklanandan soň okuw ýoluny düzmäge kömek etmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Помогать построить учебный путь после подтверждения цели"
+        },
+        {
+          "locale": "en",
+          "value": "Help build a learning path after goal confirmation"
+        },
+        {
+          "locale": "kk",
+          "value": "Мақсат расталғаннан кейін оқу жолын құруға көмектесу"
+        },
+        {
+          "locale": "ky",
+          "value": "Максат ырасталгандан кийин окуу жолун түзүүгө жардам берүү"
+        },
+        {
+          "locale": "uz",
+          "value": "Maqsad tasdiqlangach, o‘quv yo‘lini tuzishga yordam berish"
+        },
+        {
+          "locale": "tg",
+          "value": "Пас аз тасдиқи ҳадаф дар сохтани роҳи омӯзиш ёрӣ додан"
+        },
+        {
+          "locale": "tk",
+          "value": "Maksat tassyklanandan soň okuw ýoluny düzmäge kömek etmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "learning_path.create",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.course_search",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 40,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Искать опубликованные курсы",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Search published courses",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Жарияланған курстарды іздеу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Жарыяланган курстарды издөө",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Nashr etilgan kurslarni qidirish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Ҷустуҷӯи курсҳои нашршуда",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Çap edilen kurslary gözlemek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Искать опубликованные курсы"
+        },
+        {
+          "locale": "en",
+          "value": "Search published courses"
+        },
+        {
+          "locale": "kk",
+          "value": "Жарияланған курстарды іздеу"
+        },
+        {
+          "locale": "ky",
+          "value": "Жарыяланган курстарды издөө"
+        },
+        {
+          "locale": "uz",
+          "value": "Nashr etilgan kurslarni qidirish"
+        },
+        {
+          "locale": "tg",
+          "value": "Ҷустуҷӯи курсҳои нашршуда"
+        },
+        {
+          "locale": "tk",
+          "value": "Çap edilen kurslary gözlemek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "course.search",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.course_recommend",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 50,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Рекомендовать опубликованные курсы",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Recommend published courses",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Жарияланған курстарды ұсыну",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Жарыяланган курстарды сунуштоо",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Nashr etilgan kurslarni tavsiya qilish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Тавсия додани курсҳои нашршуда",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Çap edilen kurslary maslahat bermek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Рекомендовать опубликованные курсы"
+        },
+        {
+          "locale": "en",
+          "value": "Recommend published courses"
+        },
+        {
+          "locale": "kk",
+          "value": "Жарияланған курстарды ұсыну"
+        },
+        {
+          "locale": "ky",
+          "value": "Жарыяланган курстарды сунуштоо"
+        },
+        {
+          "locale": "uz",
+          "value": "Nashr etilgan kurslarni tavsiya qilish"
+        },
+        {
+          "locale": "tg",
+          "value": "Тавсия додани курсҳои нашршуда"
+        },
+        {
+          "locale": "tk",
+          "value": "Çap edilen kurslary maslahat bermek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "course.recommend",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.lessons",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 60,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать разобраться в материале урока",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Help understand lesson material",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Сабақ материалын түсінуге көмектесу",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Сабактын материалын түшүнүүгө жардам берүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Dars materialini tushunishga yordam berish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Барои фаҳмидани маводи дарс ёрӣ додан",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Sapak materialyna düşünmäge kömek etmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Помогать разобраться в материале урока"
+        },
+        {
+          "locale": "en",
+          "value": "Help understand lesson material"
+        },
+        {
+          "locale": "kk",
+          "value": "Сабақ материалын түсінуге көмектесу"
+        },
+        {
+          "locale": "ky",
+          "value": "Сабактын материалын түшүнүүгө жардам берүү"
+        },
+        {
+          "locale": "uz",
+          "value": "Dars materialini tushunishga yordam berish"
+        },
+        {
+          "locale": "tg",
+          "value": "Барои фаҳмидани маводи дарс ёрӣ додан"
+        },
+        {
+          "locale": "tk",
+          "value": "Sapak materialyna düşünmäge kömek etmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "lesson.explain",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.practice",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 70,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Давать подсказки в практических и технических задачах в разрешённых пределах",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Give hints within allowed limits for practical and technical tasks",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Практикалық және техникалық тапсырмалар бойынша рұқсат етілген кеңес беру",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Практикалык жана техникалык тапшырмалар боюнча уруксат чегинде кеңеш берүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Amaliy va texnik topshiriqlar bo‘yicha ruxsat doirasida maslahat berish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Дар вазифаҳои амалӣ ва техникӣ дар доираи иҷозат маслиҳат додан",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Amaly we tehniki ýumuşlarda rugsat çäginde maslahat bermek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Давать подсказки в практических и технических задачах в разрешённых пределах"
+        },
+        {
+          "locale": "en",
+          "value": "Give hints within allowed limits for practical and technical tasks"
+        },
+        {
+          "locale": "kk",
+          "value": "Практикалық және техникалық тапсырмалар бойынша рұқсат етілген кеңес беру"
+        },
+        {
+          "locale": "ky",
+          "value": "Практикалык жана техникалык тапшырмалар боюнча уруксат чегинде кеңеш берүү"
+        },
+        {
+          "locale": "uz",
+          "value": "Amaliy va texnik topshiriqlar bo‘yicha ruxsat doirasida maslahat berish"
+        },
+        {
+          "locale": "tg",
+          "value": "Дар вазифаҳои амалӣ ва техникӣ дар доираи иҷозат маслиҳат додан"
+        },
+        {
+          "locale": "tk",
+          "value": "Amaly we tehniki ýumuşlarda rugsat çäginde maslahat bermek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "task.hint",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.technical_tasks",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 80,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Подготавливать предложение технического задания",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Prepare a technical specification proposal",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Техникалық тапсырма ұсынысын дайындау",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Техникалык тапшырманын сунушун даярдоо",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Texnik topshiriq taklifini tayyorlash",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Омода кардани пешниҳоди супориши техникӣ",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Tehniki ýumuş teklibini taýýarlamak",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Подготавливать предложение технического задания"
+        },
+        {
+          "locale": "en",
+          "value": "Prepare a technical specification proposal"
+        },
+        {
+          "locale": "kk",
+          "value": "Техникалық тапсырма ұсынысын дайындау"
+        },
+        {
+          "locale": "ky",
+          "value": "Техникалык тапшырманын сунушун даярдоо"
+        },
+        {
+          "locale": "uz",
+          "value": "Texnik topshiriq taklifini tayyorlash"
+        },
+        {
+          "locale": "tg",
+          "value": "Омода кардани пешниҳоди супориши техникӣ"
+        },
+        {
+          "locale": "tk",
+          "value": "Tehniki ýumuş teklibini taýýarlamak"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "technical_specification.create",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.calendar_read",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 90,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Показывать учебное расписание",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Show the learning schedule",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу кестесін көрсету",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу жадыбалын көрсөтүү",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv jadvalini ko‘rsatish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Нишон додани ҷадвали омӯзиш",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw tertibini görkezmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Показывать учебное расписание"
+        },
+        {
+          "locale": "en",
+          "value": "Show the learning schedule"
+        },
+        {
+          "locale": "kk",
+          "value": "Оқу кестесін көрсету"
+        },
+        {
+          "locale": "ky",
+          "value": "Окуу жадыбалын көрсөтүү"
+        },
+        {
+          "locale": "uz",
+          "value": "O‘quv jadvalini ko‘rsatish"
+        },
+        {
+          "locale": "tg",
+          "value": "Нишон додани ҷадвали омӯзиш"
+        },
+        {
+          "locale": "tk",
+          "value": "Okuw tertibini görkezmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "calendar.schedule.get",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.calendar_plan",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 100,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Предлагать учебное расписание",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Propose a learning schedule",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу кестесін ұсыну",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу жадыбалын сунуштоо",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv jadvalini taklif qilish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Пешниҳод кардани ҷадвали омӯзиш",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw tertibini teklip etmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Предлагать учебное расписание"
+        },
+        {
+          "locale": "en",
+          "value": "Propose a learning schedule"
+        },
+        {
+          "locale": "kk",
+          "value": "Оқу кестесін ұсыну"
+        },
+        {
+          "locale": "ky",
+          "value": "Окуу жадыбалын сунуштоо"
+        },
+        {
+          "locale": "uz",
+          "value": "O‘quv jadvalini taklif qilish"
+        },
+        {
+          "locale": "tg",
+          "value": "Пешниҳод кардани ҷадвали омӯзиш"
+        },
+        {
+          "locale": "tk",
+          "value": "Okuw tertibini teklip etmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "calendar.schedule.plan",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "actor.capabilities.calendar_move",
+      "category": "actor_capabilities",
+      "visibility": "PUBLIC",
+      "sort_order": 110,
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Предлагать перенос учебного занятия",
+          "description": ""
+        },
+        {
+          "locale": "en",
+          "title": "Propose rescheduling a learning session",
+          "description": ""
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу сабағын ауыстыруды ұсыну",
+          "description": ""
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу сабагын жылдырууну сунуштоо",
+          "description": ""
+        },
+        {
+          "locale": "uz",
+          "title": "Mashg‘ulot vaqtini ko‘chirishni taklif qilish",
+          "description": ""
+        },
+        {
+          "locale": "tg",
+          "title": "Пешниҳоди тағйири вақти машғулият",
+          "description": ""
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw sapagynyň wagtyny üýtgetmegi teklip etmek",
+          "description": ""
+        }
+      ],
+      "aliases": [
+        {
+          "locale": "ru",
+          "value": "Предлагать перенос учебного занятия"
+        },
+        {
+          "locale": "en",
+          "value": "Propose rescheduling a learning session"
+        },
+        {
+          "locale": "kk",
+          "value": "Оқу сабағын ауыстыруды ұсыну"
+        },
+        {
+          "locale": "ky",
+          "value": "Окуу сабагын жылдырууну сунуштоо"
+        },
+        {
+          "locale": "uz",
+          "value": "Mashg‘ulot vaqtini ko‘chirishni taklif qilish"
+        },
+        {
+          "locale": "tg",
+          "value": "Пешниҳоди тағйири вақти машғулият"
+        },
+        {
+          "locale": "tk",
+          "value": "Okuw sapagynyň wagtyny üýtgetmegi teklip etmek"
+        }
+      ],
+      "intents": [
+        "help.platform",
+        "help.availability"
+      ],
+      "capabilities": [
+        {
+          "actor_type": "teacher",
+          "code": "calendar.event.reschedule",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "topic": "actor.capabilities.orientation",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать выбрать направление в программировании",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Помогать выбрать направление в программировании. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Help choose a programming direction",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Help choose a programming direction. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Бағдарламалау бағытын таңдауға көмектесу",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Бағдарламалау бағытын таңдауға көмектесу. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Программалоо багытын тандоого жардам берүү",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Программалоо багытын тандоого жардам берүү. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Dasturlash yo‘nalishini tanlashga yordam berish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Dasturlash yo‘nalishini tanlashga yordam berish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Барои интихоби самти барномасозӣ ёрӣ додан",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Барои интихоби самти барномасозӣ ёрӣ додан. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Programmirleme ugruny saýlamaga kömek etmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Programmirleme ugruny saýlamaga kömek etmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.goals",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать определить и создать учебную цель",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Помогать определить и создать учебную цель. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Help define and create a learning goal",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Help define and create a learning goal. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу мақсатын анықтауға және құруға көмектесу",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Оқу мақсатын анықтауға және құруға көмектесу. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу максатын аныктоого жана түзүүгө жардам берүү",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Окуу максатын аныктоого жана түзүүгө жардам берүү. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv maqsadini aniqlash va yaratishga yordam berish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "O‘quv maqsadini aniqlash va yaratishga yordam berish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Барои муайян ва эҷод кардани ҳадафи омӯзиш ёрӣ додан",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Барои муайян ва эҷод кардани ҳадафи омӯзиш ёрӣ додан. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw maksadyny kesgitlemäge we döretmäge kömek etmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Okuw maksadyny kesgitlemäge we döretmäge kömek etmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.learning_path",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать построить учебный путь после подтверждения цели",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Помогать построить учебный путь после подтверждения цели. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Help build a learning path after goal confirmation",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Help build a learning path after goal confirmation. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Мақсат расталғаннан кейін оқу жолын құруға көмектесу",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Мақсат расталғаннан кейін оқу жолын құруға көмектесу. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Максат ырасталгандан кийин окуу жолун түзүүгө жардам берүү",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Максат ырасталгандан кийин окуу жолун түзүүгө жардам берүү. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Maqsad tasdiqlangach, o‘quv yo‘lini tuzishga yordam berish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Maqsad tasdiqlangach, o‘quv yo‘lini tuzishga yordam berish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Пас аз тасдиқи ҳадаф дар сохтани роҳи омӯзиш ёрӣ додан",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Пас аз тасдиқи ҳадаф дар сохтани роҳи омӯзиш ёрӣ додан. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Maksat tassyklanandan soň okuw ýoluny düzmäge kömek etmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Maksat tassyklanandan soň okuw ýoluny düzmäge kömek etmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.course_search",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Искать опубликованные курсы",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Искать опубликованные курсы. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Search published courses",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Search published courses. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Жарияланған курстарды іздеу",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Жарияланған курстарды іздеу. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Жарыяланган курстарды издөө",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Жарыяланган курстарды издөө. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Nashr etilgan kurslarni qidirish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Nashr etilgan kurslarni qidirish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Ҷустуҷӯи курсҳои нашршуда",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Ҷустуҷӯи курсҳои нашршуда. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Çap edilen kurslary gözlemek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Çap edilen kurslary gözlemek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.course_recommend",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Рекомендовать опубликованные курсы",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Рекомендовать опубликованные курсы. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Recommend published courses",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Recommend published courses. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Жарияланған курстарды ұсыну",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Жарияланған курстарды ұсыну. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Жарыяланган курстарды сунуштоо",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Жарыяланган курстарды сунуштоо. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Nashr etilgan kurslarni tavsiya qilish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Nashr etilgan kurslarni tavsiya qilish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Тавсия додани курсҳои нашршуда",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Тавсия додани курсҳои нашршуда. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Çap edilen kurslary maslahat bermek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Çap edilen kurslary maslahat bermek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.lessons",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Помогать разобраться в материале урока",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Помогать разобраться в материале урока. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Help understand lesson material",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Help understand lesson material. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Сабақ материалын түсінуге көмектесу",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Сабақ материалын түсінуге көмектесу. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Сабактын материалын түшүнүүгө жардам берүү",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Сабактын материалын түшүнүүгө жардам берүү. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Dars materialini tushunishga yordam berish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Dars materialini tushunishga yordam berish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Барои фаҳмидани маводи дарс ёрӣ додан",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Барои фаҳмидани маводи дарс ёрӣ додан. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Sapak materialyna düşünmäge kömek etmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Sapak materialyna düşünmäge kömek etmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.practice",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Давать подсказки в практических и технических задачах в разрешённых пределах",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Давать подсказки в практических и технических задачах в разрешённых пределах. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Give hints within allowed limits for practical and technical tasks",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Give hints within allowed limits for practical and technical tasks. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Практикалық және техникалық тапсырмалар бойынша рұқсат етілген кеңес беру",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Практикалық және техникалық тапсырмалар бойынша рұқсат етілген кеңес беру. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Практикалык жана техникалык тапшырмалар боюнча уруксат чегинде кеңеш берүү",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Практикалык жана техникалык тапшырмалар боюнча уруксат чегинде кеңеш берүү. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Amaliy va texnik topshiriqlar bo‘yicha ruxsat doirasida maslahat berish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Amaliy va texnik topshiriqlar bo‘yicha ruxsat doirasida maslahat berish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Дар вазифаҳои амалӣ ва техникӣ дар доираи иҷозат маслиҳат додан",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Дар вазифаҳои амалӣ ва техникӣ дар доираи иҷозат маслиҳат додан. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Amaly we tehniki ýumuşlarda rugsat çäginde maslahat bermek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Amaly we tehniki ýumuşlarda rugsat çäginde maslahat bermek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.technical_tasks",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Подготавливать предложение технического задания",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Подготавливать предложение технического задания. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Prepare a technical specification proposal",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Prepare a technical specification proposal. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Техникалық тапсырма ұсынысын дайындау",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Техникалық тапсырма ұсынысын дайындау. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Техникалык тапшырманын сунушун даярдоо",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Техникалык тапшырманын сунушун даярдоо. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Texnik topshiriq taklifini tayyorlash",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Texnik topshiriq taklifini tayyorlash. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Омода кардани пешниҳоди супориши техникӣ",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Омода кардани пешниҳоди супориши техникӣ. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Tehniki ýumuş teklibini taýýarlamak",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Tehniki ýumuş teklibini taýýarlamak. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.calendar_read",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Показывать учебное расписание",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Показывать учебное расписание. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Show the learning schedule",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Show the learning schedule. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу кестесін көрсету",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Оқу кестесін көрсету. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу жадыбалын көрсөтүү",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Окуу жадыбалын көрсөтүү. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv jadvalini ko‘rsatish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "O‘quv jadvalini ko‘rsatish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Нишон додани ҷадвали омӯзиш",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Нишон додани ҷадвали омӯзиш. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw tertibini görkezmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Okuw tertibini görkezmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.calendar_plan",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Предлагать учебное расписание",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Предлагать учебное расписание. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Propose a learning schedule",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Propose a learning schedule. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу кестесін ұсыну",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Оқу кестесін ұсыну. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу жадыбалын сунуштоо",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Окуу жадыбалын сунуштоо. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "O‘quv jadvalini taklif qilish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "O‘quv jadvalini taklif qilish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Пешниҳод кардани ҷадвали омӯзиш",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Пешниҳод кардани ҷадвали омӯзиш. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw tertibini teklip etmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Okuw tertibini teklip etmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "topic": "actor.capabilities.calendar_move",
+      "variant": "default",
+      "visibility": "PUBLIC",
+      "translations": [
+        {
+          "locale": "ru",
+          "title": "Предлагать перенос учебного занятия",
+          "summary": "Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "content": "Предлагать перенос учебного занятия. Конкретная доступность зависит от текущего учебного контекста и разрешений.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "en",
+          "title": "Propose rescheduling a learning session",
+          "summary": "Actual availability depends on current learning context and permissions.",
+          "content": "Propose rescheduling a learning session. Actual availability depends on current learning context and permissions.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "kk",
+          "title": "Оқу сабағын ауыстыруды ұсыну",
+          "summary": "Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "content": "Оқу сабағын ауыстыруды ұсыну. Нақты қолжетімділік оқу контекстіне және рұқсаттарға байланысты.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "ky",
+          "title": "Окуу сабагын жылдырууну сунуштоо",
+          "summary": "Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "content": "Окуу сабагын жылдырууну сунуштоо. Иш жүзүндө жеткиликтүүлүк окуу контекстине жана уруксаттарга жараша болот.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "uz",
+          "title": "Mashg‘ulot vaqtini ko‘chirishni taklif qilish",
+          "summary": "Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "content": "Mashg‘ulot vaqtini ko‘chirishni taklif qilish. Amaldagi imkoniyat o‘quv konteksti va ruxsatlarga bog‘liq.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tg",
+          "title": "Пешниҳоди тағйири вақти машғулият",
+          "summary": "Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "content": "Пешниҳоди тағйири вақти машғулият. Дастрасии воқеӣ аз заминаи омӯзиш ва иҷозатҳо вобаста аст.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        },
+        {
+          "locale": "tk",
+          "title": "Okuw sapagynyň wagtyny üýtgetmegi teklip etmek",
+          "summary": "Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "content": "Okuw sapagynyň wagtyny üýtgetmegi teklip etmek. Hakyky elýeterlilik okuw ýagdaýyna we rugsatlara bagly.",
+          "format": "plain",
+          "steps": [],
+          "links": []
+        }
+      ]
+    }
+  ]
+}

@@ -99,7 +99,7 @@ func write(out io.Writer, v any) error {
 	return e.Encode(v)
 }
 
-const usage = "ms-go-help-cli category|topic|article list|get|create|update|archive; catalog tree|status|validate|publish; release list|rollback; draft list|get|preview; audit list; search; resolve; locale list; seed validate|apply; health; version"
+const usage = "ms-go-help-cli category|topic|article list|get|create|update|archive; catalog tree|status|validate|publish; release list|rollback; draft list|get|preview; capability registry|preview; audit list; search; resolve; locale list; seed validate|apply; health; version"
 
 func Run(ctx context.Context, args []string, out, errOut io.Writer, getenv func(string) string) error {
 	if len(args) == 0 || args[0] == "--help" || args[0] == "help" {
@@ -309,6 +309,18 @@ func Run(ctx context.Context, args []string, out, errOut io.Writer, getenv func(
 				path += "/revisions/" + strconv.FormatInt(*version, 10)
 			}
 		}
+	case "capability registry":
+		admin = true
+		path = "/admin/v1/capability-registry"
+	case "capability preview":
+		in := domain.CapabilityPreviewRequest{ExpectedDraftVersion: *expectedDraft, Locale: *locale}
+		if !in.Valid() || *dry || *role != "guest" || *actor != "" {
+			return domain.ErrInvalid
+		}
+		admin = true
+		method = "POST"
+		path = "/admin/v1/catalog/capability-preview"
+		body = in
 	case "draft preview":
 		admin = true
 		method = "POST"
@@ -348,7 +360,7 @@ func Run(ctx context.Context, args []string, out, errOut io.Writer, getenv func(
 	default:
 		return errors.New(usage)
 	}
-	if method == "GET" && (strings.HasPrefix(path, "/api/v1/") || strings.HasPrefix(path, "/admin/v1/")) {
+	if method == "GET" && path != "/admin/v1/capability-registry" && (strings.HasPrefix(path, "/api/v1/") || strings.HasPrefix(path, "/admin/v1/")) {
 		path += "?" + q.Encode()
 	}
 	r, err := c.Call(ctx, method, path, body, admin)
@@ -402,7 +414,7 @@ func applySeed(ctx context.Context, c Client, s domain.Seed, start int64, out io
 		cats[v.Code] = r.ID
 	}
 	for _, v := range s.Topics {
-		r, err := call("topic", domain.Edit{Topic: &domain.TopicDraft{Code: v.Code, CategoryID: cats[v.Category], Status: "ACTIVE", Visibility: v.Visibility, Translations: v.Translations, Aliases: v.Aliases, Intents: v.Intents}})
+		r, err := call("topic", domain.Edit{Topic: &domain.TopicDraft{Code: v.Code, CategoryID: cats[v.Category], Status: "ACTIVE", Visibility: v.Visibility, Translations: v.Translations, Aliases: v.Aliases, Intents: v.Intents, SortOrder: v.SortOrder, Capabilities: v.Capabilities}})
 		if err != nil {
 			return err
 		}

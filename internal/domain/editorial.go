@@ -256,6 +256,9 @@ func (e Edit) Validate() error {
 			}
 			seen[key] = true
 		}
+		if err := ValidateCapabilityTopic(*t); err != nil {
+			return err
+		}
 	case "help.article.manage":
 		a := e.Article
 		if !identity(a.ID, a.ExpectedRevision) || !ValidID(a.TopicID) || !simpleCode.MatchString(a.Variant) || len(a.Variant) > 64 || !status(a.Status) || !visibility(a.Visibility) || !contents(a.Translations) || len(a.Conditions) > 20 || (a.ActorType != "" && (!simpleCode.MatchString(a.ActorType) || len(a.ActorType) > 64)) {

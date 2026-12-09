@@ -28,6 +28,14 @@ SELECT
  OR EXISTS(SELECT 1 FROM help_category c JOIN help_category_revision r ON r.id=c.draft_revision_id WHERE r.status='ACTIVE' AND (NOT EXISTS(SELECT 1 FROM active_tree WHERE id=c.id) OR NOT EXISTS(SELECT 1 FROM help_category_translation WHERE revision_id=r.id)))
  OR EXISTS(SELECT 1 FROM help_topic t LEFT JOIN help_topic_revision r ON r.id=t.draft_revision_id WHERE r.id IS NULL OR (r.status='ACTIVE' AND (NOT EXISTS(SELECT 1 FROM active_tree WHERE id=r.category_id) OR NOT EXISTS(SELECT 1 FROM help_topic_translation WHERE revision_id=r.id))))
  OR EXISTS(SELECT 1 FROM help_article a LEFT JOIN help_article_revision r ON r.id=a.draft_revision_id LEFT JOIN help_topic t ON t.id=a.topic_id LEFT JOIN help_topic_revision tr ON tr.id=t.draft_revision_id WHERE r.id IS NULL OR (r.status='ACTIVE' AND (tr.status IS DISTINCT FROM 'ACTIVE' OR NOT EXISTS(SELECT 1 FROM help_article_translation WHERE revision_id=r.id))))
+ OR EXISTS(SELECT 1 FROM help_topic t JOIN help_topic_revision r ON r.id=t.draft_revision_id
+ WHERE t.code LIKE 'actor.capabilities.%' AND r.status='ACTIVE' AND (
+ r.visibility<>'PUBLIC'
+ OR NOT EXISTS(SELECT 1 FROM help_topic_capability c WHERE c.topic_revision_id=r.id)
+ OR (SELECT count(*) FROM help_topic_translation x WHERE x.revision_id=r.id AND length(btrim(x.title)) BETWEEN 1 AND 120 AND length(x.description)<=400)<>7
+ OR NOT EXISTS(SELECT 1 FROM help_article a JOIN help_article_revision ar ON ar.id=a.draft_revision_id
+ WHERE a.topic_id=t.id AND ar.status='ACTIVE' AND ar.visibility='PUBLIC' AND ar.actor_type=''
+ AND cardinality(ar.audience_roles)=0 AND NOT EXISTS(SELECT 1 FROM help_article_condition c WHERE c.revision_id=ar.id))))
  OR EXISTS(SELECT 1 FROM help_topic t JOIN help_topic_revision r ON r.id=t.draft_revision_id JOIN help_topic_relation rel ON rel.topic_revision_id=r.id JOIN help_topic other ON other.id=rel.related_topic_id LEFT JOIN help_topic_revision o ON o.id=other.draft_revision_id WHERE r.status='ACTIVE' AND o.status IS DISTINCT FROM 'ACTIVE')
 `
 	var invalid bool
@@ -65,6 +73,9 @@ func (s Store) PublishCatalog(ctx context.Context, p domain.Principal, in domain
 			if err := validateRollback(ctx, tx, in.RollbackVersion); err != nil {
 				return out, err
 			}
+		}
+		if err := s.validateRegistryForRelease(ctx, tx, in.RollbackVersion); err != nil {
+			return out, err
 		}
 		// Hash the exact ordered typed manifest, not mutable draft contents.
 		var manifest string

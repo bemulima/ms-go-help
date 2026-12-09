@@ -32,6 +32,9 @@ func (s Service) Edit(ctx context.Context, p domain.Principal, e domain.Edit) (d
 	grants := []string{"help.translation.manage"}
 	if e.Topic != nil {
 		grants = append(grants, "help.alias.manage")
+		if domain.IsCapabilityTopic(e.Topic.Code) {
+			grants = append(grants, "help.capability.manage")
+		}
 	}
 	if e.Article != nil {
 		grants = append(grants, "help.condition.manage")
